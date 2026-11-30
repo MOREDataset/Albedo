@@ -1,0 +1,61 @@
+region,duration,definition,years,median_days,min_days,max_days,theil_sen_days_per_decade,ci95_low,ci95_high,kendall_tau,mann_kendall_p_classical,mk_variance_factor,mann_kendall_p,bh_fdr_q,lag1_autocorr_residuals
+Arctic Tundra,albedo_season,Albedo below 0.2,23,108,82,117,-2.5,-6.66667,2,-0.16996,0.265765,1,0.265765,0.799278,0.203375
+Arctic Tundra,albedo_peak,Albedo at its summer low (below 0.2 and within 0.02 of the lowest),23,94,68,110,-4.28571,-10,4.73684,-0.15415,0.313992,1,0.313992,0.799278,0.266365
+Arctic Tundra,ndsi_season,NDSI snow cover below 0.15,15,106,85,116,-0.625,-6,10,-0.047619,0.842321,1,0.842321,0.941016,-0.134915
+Arctic Tundra,ndsi_peak,NDSI snow cover at its summer low (below 0.15 and within 0.05 of the lowest),21,74,51,101,-4.30556,-13.3333,2.5,-0.219048,0.172879,1,0.172879,0.799278,0.107426
+Arctic Tundra,t2m_season,air temperature above 0 degC,23,125,104,136,0,-4.44444,4.66667,-0.00395257,1,1,1,1,0.0608992
+Arctic Tundra,t2m_peak,air temperature at its summer high (within 2 degC of the highest),23,10,5,35,0,-5,2.5,-0.0513834,0.749777,1,0.749777,0.941016,0.303105
+Bering Tundra,albedo_season,Albedo below 0.2,23,130,112,156,-0.666667,-8,8.75,-0.0395257,0.811623,1,0.811623,0.941016,-0.0165874
+Bering Tundra,albedo_peak,Albedo at its summer low (below 0.2 and within 0.02 of the lowest),23,119,68,148,7.5,-2.72727,23.3333,0.229249,0.131547,1,0.131547,0.799278,-0.0226844
+Bering Tundra,ndsi_season,NDSI snow cover below 0.15,2,124,116,132,,,,,,,,,
+Bering Tundra,ndsi_peak,NDSI snow cover at its summer low (below 0.15 and within 0.05 of the lowest),10,100.5,75,114,-3.33333,-21.4286,11,-0.244444,0.371093,1,0.371093,0.799278,0.107025
+Bering Tundra,t2m_season,air temperature above 0 degC,23,147,121,174,3,-5.29412,14,0.106719,0.490875,1,0.490875,0.831248,0.356272
+Bering Tundra,t2m_peak,air temperature at its summer high (within 2 degC of the highest),23,16,6,27,-2.5,-7,2.22222,-0.158103,0.300918,1,0.300918,0.799278,-0.0189666
+Bering Taiga,albedo_season,Albedo below 0.2,23,159,140,193,-2.72727,-14.2105,10.7692,-0.083004,0.596842,1.51565,0.667452,0.934432,0.656047
+Bering Taiga,albedo_peak,Albedo at its summer low (below 0.2 and within 0.02 of the lowest),23,134,68,168,7.5,-8.33333,30,0.15415,0.315235,1,0.315235,0.799278,0.0984795
+Bering Taiga,ndsi_season,NDSI snow cover below 0.15,4,134,127,152,,,,,,,,,
+Bering Taiga,ndsi_peak,NDSI snow cover at its summer low (below 0.15 and within 0.05 of the lowest),10,111,95,129,0,-18.3333,13.3333,-0.0666667,0.855331,1,0.855331,0.941016,0.205195
+Bering Taiga,t2m_season,air temperature above 0 degC,23,177,152,202,3.68421,-6.66667,14.6667,0.0988142,0.525889,1,0.525889,0.831248,0.171286
+Bering Taiga,t2m_peak,air temperature at its summer high (within 2 degC of the highest),23,16,5,53,0,-7.69231,6.15385,-0.0355731,0.83201,1,0.83201,0.941016,-0.111946
+Intermontane Boreal,albedo_season,Albedo below 0.2,22,158.5,145,174,-4.16667,-9.28571,2.5,-0.190476,0.223405,1,0.223405,0.799278,-0.333293
+Intermontane Boreal,albedo_peak,Albedo at its summer low (below 0.2 and within 0.02 of the lowest),23,135,114,161,3.33333,-5,10,0.110672,0.473783,1,0.473783,0.831248,-0.0309162
+Intermontane Boreal,ndsi_season,NDSI snow cover below 0.15,6,137.5,132,141,,,,,,,,,
+Intermontane Boreal,ndsi_peak,NDSI snow cover at its summer low (below 0.15 and within 0.05 of the lowest),15,119,100,136,-5,-11.6667,3.33333,-0.304762,0.124542,1,0.124542,0.799278,-0.246517
+Intermontane Boreal,t2m_season,air temperature above 0 degC,23,164,149,178,6.66667,1,13.3333,0.332016,0.0280991,1,0.0280991,0.786774,0.130227
+Intermontane Boreal,t2m_peak,air temperature at its summer high (within 2 degC of the highest),23,15,6,33,-2.85714,-9.04762,3.33333,-0.12253,0.427101,1,0.427101,0.805938,0.0585446
+Alaska Range Transition,albedo_season,Albedo below 0.2,23,135,115,157,-1.33333,-10,7.33333,-0.0474308,0.771034,1,0.771034,0.941016,0.118364
+Alaska Range Transition,albedo_peak,Albedo at its summer low (below 0.2 and within 0.02 of the lowest),23,106,92,126,3.33333,-5,10.5556,0.142292,0.354792,1,0.354792,0.799278,-0.0752769
+Alaska Range Transition,ndsi_season,NDSI snow cover below 0.15,23,102,77,127,-5.45455,-13.75,5,-0.181818,0.234485,1,0.234485,0.799278,0.184695
+Alaska Range Transition,ndsi_peak,NDSI snow cover at its summer low (below 0.15 and within 0.05 of the lowest),22,65,40,96,-3.33333,-16.25,8.57143,-0.0822511,0.611193,1,0.611193,0.884062,-0.0124051
+Alaska Range Transition,t2m_season,air temperature above 0 degC,23,154,121,176,4.61538,-4.375,12.8571,0.201581,0.186045,1,0.186045,0.799278,0.105321
+Alaska Range Transition,t2m_peak,air temperature at its summer high (within 2 degC of the highest),23,19,6,54,-3,-11.25,6.11111,-0.102767,0.508642,1,0.508642,0.831248,-0.141698
+Pacific Mountains Transition,albedo_season,Albedo below 0.2,22,174,139,210,-3.125,-16.875,8.57143,-0.0995671,0.534374,1,0.534374,0.831248,0.20982
+Pacific Mountains Transition,albedo_peak,Albedo at its summer low (below 0.2 and within 0.02 of the lowest),23,154,126,173,-5,-15,6.15385,-0.162055,0.289991,1,0.289991,0.799278,0.145306
+Pacific Mountains Transition,ndsi_season,NDSI snow cover below 0.15,8,146.5,101,153,,,,,,,,,
+Pacific Mountains Transition,ndsi_peak,NDSI snow cover at its summer low (below 0.15 and within 0.05 of the lowest),19,118,92,136,-2.5,-14,4.16667,-0.175439,0.307825,1,0.307825,0.799278,0.213473
+Pacific Mountains Transition,t2m_season,air temperature above 0 degC,23,170,150,197,4.66667,0,10,0.27668,0.0676677,1,0.0676677,0.799278,-0.0659957
+Pacific Mountains Transition,t2m_peak,air temperature at its summer high (within 2 degC of the highest),23,17,6,44,0,-8.57143,6.36364,0,1,1,1,1,0.130415
+Coast Mountains Transition,albedo_season,Albedo below 0.2,23,87,13,122,21.8182,3.33333,45.3333,0.347826,0.0214416,1,0.0214416,0.786774,0.093068
+Coast Mountains Transition,albedo_peak,Albedo at its summer low (below 0.2 and within 0.02 of the lowest),23,40,15,66,7.14286,-4.44444,17.5,0.166008,0.277933,1,0.277933,0.799278,-0.340493
+Coast Mountains Transition,ndsi_season,NDSI snow cover below 0.15,23,2,0,11,0.588235,0,2.5,0.15415,0.302635,1,0.302635,0.799278,-0.179247
+Coast Mountains Transition,ndsi_peak,NDSI snow cover at its summer low (below 0.15 and within 0.05 of the lowest),23,2,0,13,0.588235,0,2.5,0.166008,0.265886,1,0.265886,0.799278,0.0579377
+Coast Mountains Transition,t2m_season,air temperature above 0 degC,23,118,100,134,-4.61538,-9.33333,2,-0.209486,0.168353,1,0.168353,0.799278,-0.0372753
+Coast Mountains Transition,t2m_peak,air temperature at its summer high (within 2 degC of the highest),23,23,8,44,-0.666667,-8.23529,5.26316,-0.027668,0.873801,1,0.873801,0.941016,0.12877
+Coastal Rainforests,albedo_season,Albedo below 0.2,23,90,15,126,-1.66667,-15,13.8462,-0.0434783,0.791557,1,0.791557,0.941016,0.107922
+Coastal Rainforests,albedo_peak,Albedo at its summer low (below 0.2 and within 0.02 of the lowest),23,45,15,89,-5.55556,-18.4615,9.41176,-0.162055,0.289653,1,0.289653,0.799278,0.409327
+Coastal Rainforests,ndsi_season,NDSI snow cover below 0.15,23,0,0,15,0,0,0,0.083004,0.490755,1,0.490755,0.831248,0.0946146
+Coastal Rainforests,ndsi_peak,NDSI snow cover at its summer low (below 0.15 and within 0.05 of the lowest),21,0,0,6,0,0,0,0.047619,0.689471,1,0.689471,0.941016,0.0416426
+Coastal Rainforests,t2m_season,air temperature above 0 degC,23,174,149,200,4.66667,-1.25,13.8889,0.252964,0.0955606,1,0.0955606,0.799278,0.134177
+Coastal Rainforests,t2m_peak,air temperature at its summer high (within 2 degC of the highest),23,20,7,58,1,-8.88889,10,0.0434783,0.790938,1,0.790938,0.941016,0.00226977
+Aleutian Meadows,albedo_season,Albedo below 0.2,23,153,106,185,2.22222,-13.6364,23.3333,0.0355731,0.832435,1.52384,0.863912,0.941016,0.430456
+Aleutian Meadows,albedo_peak,Albedo at its summer low (below 0.2 and within 0.02 of the lowest),23,114,69,157,10,-10,26.6667,0.13834,0.368429,1,0.368429,0.799278,-0.0950789
+Aleutian Meadows,ndsi_season,NDSI snow cover below 0.15,17,123,84,149,-3.33333,-23.3333,11.4286,-0.102941,0.590828,1,0.590828,0.884062,0.0294968
+Aleutian Meadows,ndsi_peak,NDSI snow cover at its summer low (below 0.15 and within 0.05 of the lowest),21,76,28,101,4.42308,-6.66667,18.4615,0.128571,0.431753,1,0.431753,0.805938,0.403065
+Aleutian Meadows,t2m_season,air temperature above 0 degC,23,192,152,233,7.69231,-10,24,0.209486,0.169348,1.67043,0.287632,0.799278,0.408329
+Aleutian Meadows,t2m_peak,air temperature at its summer high (within 2 degC of the highest),23,26,7,74,3.75,-7.77778,17.2727,0.12253,0.427101,1,0.427101,0.805938,-0.393045
+All Alaska,albedo_season,Albedo below 0.2,23,129,109,173,0,-6.25,6.66667,0.0158103,0.936472,1,0.936472,0.971156,0.00605478
+All Alaska,albedo_peak,Albedo at its summer low (below 0.2 and within 0.02 of the lowest),23,109,90,121,1.11111,-6.66667,8.57143,0.0316206,0.853041,1.92501,0.893789,0.944381,0.432745
+All Alaska,ndsi_season,NDSI snow cover below 0.15,20,124,110,135,-0.651261,-7.77778,6,-0.0526316,0.7695,1,0.7695,0.941016,-0.0565003
+All Alaska,ndsi_peak,NDSI snow cover at its summer low (below 0.15 and within 0.05 of the lowest),23,82,49,108,-3.84615,-20,10.6667,-0.0790514,0.615686,1,0.615686,0.884062,0.153704
+All Alaska,t2m_season,air temperature above 0 degC,23,152,123,175,2.85714,-3.63636,10,0.142292,0.353555,1,0.353555,0.799278,-0.0502719
+All Alaska,t2m_peak,air temperature at its summer high (within 2 degC of the highest),23,20,7,55,-4,-12.5,5.45455,-0.12253,0.427101,1,0.427101,0.805938,-0.130086

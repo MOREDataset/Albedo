@@ -1,0 +1,101 @@
+region,metric,unit,years,theil_sen_per_decade,kendall_tau,mann_kendall_p,bh_fdr_q
+Arctic Tundra,mean Mar-Oct,Albedo,23,0.00568177,0.13834,0.369209,0.949184
+Arctic Tundra,spring peak,Albedo,23,0.0034327,0.177866,0.245211,0.939976
+Arctic Tundra,spring peak date,day of year,23,1,0.0395257,0.811796,0.97455
+Arctic Tundra,summer mean JJA,Albedo,23,0.0056072,0.288538,0.0572296,0.37608
+Arctic Tundra,summer minimum,Albedo,23,0.0036213,0.509881,0.00072344,0.0332782
+Arctic Tundra,amplitude,Albedo,23,-0.000468336,-0.0118577,0.957875,1
+Arctic Tundra,half-melt date,day of year,23,0.58222,0.0592885,0.711571,0.97455
+Arctic Tundra,melt duration 20-80 %,days,23,-0.147918,-0.0197628,0.915867,0.979764
+Arctic Tundra,autumn half-return date,day of year,22,1.93934,0.0909091,0.572782,0.97455
+Arctic Tundra,snow-free season,days,22,0.562072,0.004329,1,1
+Bering Tundra,mean Mar-Oct,Albedo,23,0.00419924,0.0988142,0.526178,0.949184
+Bering Tundra,spring peak,Albedo,23,0.00538361,0.209486,0.169646,0.780369
+Bering Tundra,spring peak date,day of year,23,-0.555556,-0.0474308,0.770617,0.97455
+Bering Tundra,summer mean JJA,Albedo,23,0.00294012,0.407115,0.00706284,0.0928259
+Bering Tundra,summer minimum,Albedo,23,0.00381648,0.486166,0.00127266,0.0390281
+Bering Tundra,amplitude,Albedo,23,0.00027734,0.0197628,0.915867,0.979764
+Bering Tundra,half-melt date,day of year,23,1.01733,0.0592885,0.711571,0.97455
+Bering Tundra,melt duration 20-80 %,days,23,1.87171,0.106719,0.49229,0.949184
+Bering Tundra,autumn half-return date,day of year,13,-0.678795,-0.0512821,0.854777,0.97455
+Bering Tundra,snow-free season,days,13,-4.49605,-0.179487,0.427711,0.949184
+Bering Taiga,mean Mar-Oct,Albedo,23,-0.00223434,-0.0355731,0.832666,0.97455
+Bering Taiga,spring peak,Albedo,23,0.00367468,0.0592885,0.711571,0.97455
+Bering Taiga,spring peak date,day of year,23,-4,-0.181818,0.233831,0.935324
+Bering Taiga,summer mean JJA,Albedo,23,0.0015542,0.407115,0.00706284,0.0928259
+Bering Taiga,summer minimum,Albedo,23,0.00333816,0.407115,0.00706284,0.0928259
+Bering Taiga,amplitude,Albedo,23,0.000298282,0.00395257,1,1
+Bering Taiga,half-melt date,day of year,23,-0.155595,-0.0197628,0.915867,0.979764
+Bering Taiga,melt duration 20-80 %,days,23,1.15787,0.106719,0.49229,0.949184
+Bering Taiga,autumn half-return date,day of year,7,,,,
+Bering Taiga,snow-free season,days,7,,,,
+Intermontane Boreal,mean Mar-Oct,Albedo,23,0.00619772,0.201581,0.186661,0.817751
+Intermontane Boreal,spring peak,Albedo,23,0.00762641,0.162055,0.290777,0.949184
+Intermontane Boreal,spring peak date,day of year,23,3,0.130435,0.396605,0.949184
+Intermontane Boreal,summer mean JJA,Albedo,23,0.00274564,0.533597,0.000401644,0.0332782
+Intermontane Boreal,summer minimum,Albedo,23,0.0022674,0.375494,0.0130434,0.149999
+Intermontane Boreal,amplitude,Albedo,23,0.00420636,0.083004,0.597354,0.97455
+Intermontane Boreal,half-melt date,day of year,23,2.71941,0.193676,0.204904,0.856873
+Intermontane Boreal,melt duration 20-80 %,days,23,2.61845,0.209486,0.169646,0.780369
+Intermontane Boreal,autumn half-return date,day of year,15,0.452883,0.047619,0.843085,0.97455
+Intermontane Boreal,snow-free season,days,15,-1.07941,-0.047619,0.843085,0.97455
+Alaska Range Transition,mean Mar-Oct,Albedo,23,0.00658089,0.114625,0.459608,0.949184
+Alaska Range Transition,spring peak,Albedo,23,0.00560948,0.130435,0.398036,0.949184
+Alaska Range Transition,spring peak date,day of year,23,4,0.134387,0.382626,0.949184
+Alaska Range Transition,summer mean JJA,Albedo,23,0.00223963,0.16996,0.267327,0.949184
+Alaska Range Transition,summer minimum,Albedo,23,1.77696e-05,0.00395257,1,1
+Alaska Range Transition,amplitude,Albedo,23,0.00669069,0.0750988,0.63451,0.97455
+Alaska Range Transition,half-melt date,day of year,23,4.01134,0.256917,0.0909765,0.557989
+Alaska Range Transition,melt duration 20-80 %,days,23,0.922553,0.0671937,0.672611,0.97455
+Alaska Range Transition,autumn half-return date,day of year,14,2.14355,0.406593,0.0487449,0.373711
+Alaska Range Transition,snow-free season,days,14,-1.6778,-0.0989011,0.661416,0.97455
+Pacific Mountains Transition,mean Mar-Oct,Albedo,23,-0.00112885,-0.0355731,0.832666,0.97455
+Pacific Mountains Transition,spring peak,Albedo,23,-0.00570223,-0.106719,0.49229,0.949184
+Pacific Mountains Transition,spring peak date,day of year,21,-1.29167,-0.0666667,0.693224,0.97455
+Pacific Mountains Transition,summer mean JJA,Albedo,23,-0.000516989,-0.0988142,0.526178,0.949184
+Pacific Mountains Transition,summer minimum,Albedo,23,-0.00175222,-0.225296,0.139144,0.753016
+Pacific Mountains Transition,amplitude,Albedo,23,-0.00290034,-0.0909091,0.56122,0.974194
+Pacific Mountains Transition,half-melt date,day of year,23,1.92962,0.13834,0.369209,0.949184
+Pacific Mountains Transition,melt duration 20-80 %,days,23,4.03696,0.44664,0.00309671,0.0712244
+Pacific Mountains Transition,autumn half-return date,day of year,10,0.626417,0.0666667,0.858028,0.97455
+Pacific Mountains Transition,snow-free season,days,10,4.97641,0.2,0.474274,0.949184
+Coast Mountains Transition,mean Mar-Oct,Albedo,23,-0.0039548,-0.0434783,0.791699,0.97455
+Coast Mountains Transition,spring peak,Albedo,23,0.00129883,0.00395257,1,1
+Coast Mountains Transition,spring peak date,day of year,23,0.769231,0.0316206,0.852939,0.97455
+Coast Mountains Transition,summer mean JJA,Albedo,23,-0.0134257,-0.320158,0.0346148,0.318456
+Coast Mountains Transition,summer minimum,Albedo,23,-0.00908401,-0.320158,0.0346148,0.318456
+Coast Mountains Transition,amplitude,Albedo,23,0.00773458,0.0909091,0.56122,0.974194
+Coast Mountains Transition,half-melt date,day of year,23,3.18844,0.209486,0.169646,0.780369
+Coast Mountains Transition,melt duration 20-80 %,days,23,0.951179,0.0197628,0.915867,0.979764
+Coast Mountains Transition,autumn half-return date,day of year,20,5.31934,0.157895,0.346764,0.949184
+Coast Mountains Transition,snow-free season,days,20,1.76113,0.0526316,0.770288,0.97455
+Coastal Rainforests,mean Mar-Oct,Albedo,23,-0.00482917,-0.0750988,0.63451,0.97455
+Coastal Rainforests,spring peak,Albedo,23,-0.0174415,-0.13834,0.369209,0.949184
+Coastal Rainforests,spring peak date,day of year,23,3.33333,0.102767,0.508938,0.949184
+Coastal Rainforests,summer mean JJA,Albedo,23,0.001393,0.0355731,0.832666,0.97455
+Coastal Rainforests,summer minimum,Albedo,23,-0.0023544,-0.106719,0.49229,0.949184
+Coastal Rainforests,amplitude,Albedo,23,-0.0168573,-0.15415,0.315573,0.949184
+Coastal Rainforests,half-melt date,day of year,23,1.72454,0.0671937,0.672611,0.97455
+Coastal Rainforests,melt duration 20-80 %,days,23,-8.9168,-0.233202,0.12557,0.722029
+Coastal Rainforests,autumn half-return date,day of year,1,,,,
+Coastal Rainforests,snow-free season,days,1,,,,
+Aleutian Meadows,mean Mar-Oct,Albedo,23,-0.00485037,-0.0750988,0.63451,0.97455
+Aleutian Meadows,spring peak,Albedo,23,-0.00941827,-0.0988142,0.526178,0.949184
+Aleutian Meadows,spring peak date,day of year,21,-5,-0.17619,0.2759,0.949184
+Aleutian Meadows,summer mean JJA,Albedo,23,0.00181071,0.13834,0.369209,0.949184
+Aleutian Meadows,summer minimum,Albedo,23,0.00126851,0.12253,0.428178,0.949184
+Aleutian Meadows,amplitude,Albedo,23,-0.0110679,-0.12253,0.428178,0.949184
+Aleutian Meadows,half-melt date,day of year,23,-2.41054,-0.0750988,0.63451,0.97455
+Aleutian Meadows,melt duration 20-80 %,days,23,2.11922,0.0513834,0.7513,0.97455
+Aleutian Meadows,autumn half-return date,day of year,2,,,,
+Aleutian Meadows,snow-free season,days,2,,,,
+All Alaska,mean Mar-Oct,Albedo,23,0.004815,0.13834,0.369209,0.949184
+All Alaska,spring peak,Albedo,23,0.00294885,0.027668,0.874092,0.979764
+All Alaska,spring peak date,day of year,23,0,0,1,1
+All Alaska,summer mean JJA,Albedo,23,0.00246116,0.304348,0.0447289,0.373711
+All Alaska,summer minimum,Albedo,23,0.00166154,0.288538,0.0572296,0.37608
+All Alaska,amplitude,Albedo,23,0.00249,0.0513834,0.7513,0.97455
+All Alaska,half-melt date,day of year,23,1.6051,0.15415,0.315573,0.949184
+All Alaska,melt duration 20-80 %,days,23,-1.00127,-0.0434783,0.791699,0.97455
+All Alaska,autumn half-return date,day of year,9,,,,
+All Alaska,snow-free season,days,9,,,,

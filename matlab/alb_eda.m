@@ -1,91 +1,3 @@
-%% ALB_EDA  Exploratory data analysis of the blue-sky Albedo archive of Alaska (1 km, 2003-2025)
-%
-% Figures (E.figDir, PDF) and tables (E.tabDir, CSV) for the paper's three research questions. Every statistic uses
-% the baseline E.base = 2003-2025, the complete years with both Terra and Aqua in MCD43; the other years of E.years
-% enter only tab01 and the five-year means (fig07, tab09). Rows of the regional results: the 9 Level-2 ecoregions,
-% then All Alaska.
-%
-% RQ1  How have Alaska's Albedo magnitude, seasonality and spatial distribution changed over 2003-2025?
-%   fig01_mean_annual_cycle     daily regional Albedo of every baseline year (7-day smoothed), coloured by its group
-%                               of years (E.yearGroups), with each group's mean, the mean of all years and annual
-%                               metrics in the legends; fig01_driver_<v>_annual_cycle: the same for NDSI, NDVI, t2m,
-%                               SWE and snowfall
-%   fig07_five_year_means       five-year Feb-Oct mean Albedo per cell and its difference from the baseline normal
-%   fig09_snow_years            statewide daily Albedo and NDSI snow cover, 1 Sep - 30 Aug of the E.snowYears
-%   fig16_Albedo_ndsi_annual_cycle   Albedo and NDSI snow cover cycles in the same panels
-%   fig17_Albedo_drivers_timeseries  daily Albedo, NDSI, SWE and air temperature, 2003-2025 as one series
-%   fig18a-f                    stage 2g: days per year past a threshold and near the summer extreme, with their
-%                               Theil-Sen trends: a Albedo below 0.2 (each year's onset, end and duration), b Albedo
-%                               at its summer low, c NDSI snow cover below 0.15 (snow-free season), d NDSI at its
-%                               summer low, e air temperature above 0 degC (thaw season), f the warmest weeks
-%   tab01 dataset by year; tab02 regional monthly climatology; tab09 five-year means by region; tab11 annual Albedo
-%   metrics of every region and year, tab11b their trends; tab12 driver annual cycles; tab13 the snow years;
-%   tab18 the durations of every region and year, tab18b their trends, tab18c the trends of the onsets and ends
-%
-% RQ2  How are Albedo anomalies associated with snow, temperature and vegetation across seasons and regions?
-%   fig02_driver_anomaly_maps   per cell and season: Spearman rho of the 8-day Albedo and driver anomalies
-%   fig03_dependence_rho_xi     Spearman rho and Chatterjee xi of Albedo vs each covariate, by ecoregion
-%   tab03 driver anomalies by region, tab03b per cell (GeoTIFF maps above E.maxCsvCells cells), tab03c by
-%   permafrost class; tab04 rho and xi statewide, tab04b by region; tab05 Spearman matrices over the pixel-days
-%
-% RQ3  How sensitive is seasonal Albedo to interannual spring air-temperature variability, and what changes are
-%      implied by mid-century CMIP6 warming scenarios? (stage 2h)
-%   fig19_temperature_sensitivity  All Alaska: the observed years and, per scenario, the temperature-scaled Albedo
-%                               of every year of E.whatIfYears (a box over the models, a line through the yearly means)
-%   fig19b_sensitivity_map      b, the Albedo change per degC of April-May air temperature, by ecoregion
-%   fig19c_change_maps          the E.whatIfYears Albedo and its change by ecoregion, one map per scenario
-%   tab19 fit, checks and estimate of every region and scenario; tab19b every region and year; tab19c the table for
-%   the paper; tab19d every region, scenario and year of E.whatIfYears; tab19e every model
-%
-% METHODS (the comments of the functions named give the details)
-%   Cells       k x k pixels of the 1-km grid, k = E.cellKm, with the static layers of Prepared\grid_<k>km; a pixel
-%               takes the ecoregion of its cell. Pixel-day thresholds follow from k (cellSettings).
-%   Curves      regional daily mean = pooled mean of the region's valid pixels (>= E.minRegDayCov of them valid),
-%               centred 7-day mean, 365-day calendar (29 Feb dropped). Annual metrics from each year's curve
-%               (cycleMetrics); trends: Theil-Sen slope, Mann-Kendall p, Benjamini-Hochberg q (senKendall, bhFdr).
-%   Five-year   per cell and period (E.periods): the mean over Feb-Oct of the period's monthly means.
-%   Durations   stage 2g (edaDurations): a season is the run of days around the summer extreme, ended by spells of
-%               >= E.durPersist days back across the threshold; the days at peak are counted over the whole year.
-%               Trends with the Mann-Kendall test corrected for autocorrelated years (E.durAutocorr).
-%   Anomalies   8-day cell means (block k = days 8k-7..8k); anomaly = block mean - the cell's baseline mean of that
-%               block. Per cell and season: Spearman rho and Chatterjee xi over the (year, block) pairs
-%               (driverMapsFile; >= E.blkMinPairs pairs), mapped as a measure, not tested.
-%   Covariates  E.nSample random pixels (seed E.seed): rho and xi of Albedo vs the daily covariates over the
-%               pixel-days of a season, and vs the static ones (elevation, slope, northness, latitude, peak NDVI,
-%               permafrost class) over the pixels' season mean Albedo; statewide and by ecoregion.
-%   RQ3         A = the sunlight-weighted Albedo of the season E.albTempBlocks (18 Feb - 23 Oct; weights: the
-%               ERA5-Land SSRD climatology), T = the mean April-May air temperature (E.albTempTBlocks). A = a + b T by
-%               least squares over the baseline years, b's E.albTempCI % range from E.albTempNBoot resamples of the
-%               years. Year y of E.whatIfYears: A(y) = the mean A + b dT(y), dT(y) = a NEX-GDDP-CMIP6 model's April-May
-%               warming of year y (edaAlbTemp). A temperature-scaled estimate, not a projection: it assumes that
-%               today's year-to-year relation holds for the forced warming.
-%   No Statistics Toolbox: percentiles, ranks, correlations and tests are local functions.
-%
-% DATA (under E.root; the 1-km EPSG:3338 grid with upper-left corner (-706000, 2375000); the covariate files are one
-% row and one column larger and are cropped from the top-left)
-%   BlueSky_Daily_TIFFs_v4\BlueSky_Albedo_daily_YYYY.tif        int16 x 1e-4, 1..10000 valid
-%   BlueSky_Daily_QA_TIFFs_v4\BlueSky_pctfull_daily_YYYY.tif    % of the value's area from full BRDF inversions
-%                                                               (0..100), 255 = nodata
-%   SnowCover_Daily_TIFFs\NDSI_SnowCover_MOD10A1_daily_YYYY.tif   0..100 valid
-%   NDVI_Daily_TIFFs\MOD09GA_NDVI_daily_YYYY.tif                x 1e-4, -2000..10000 valid
-%   ERA5_Daily_TIFFs\ERA5_t2m|swe|snowfall|ssrd_daily_YYYY.tif  ERA5-Land: t2m x 0.01 K (0 = no value), SWE and
-%                                                               snowfall x 0.1 mm, SSRD x 0.002 MJ m-2 d-1
-%   topography\ALOS_AW3D30_topography.tif   elevation (finite = the AOI), slope and aspect (degrees)
-%   F.permafrost   permaice.shp of the Circum-Arctic Map of Permafrost (Brown et al. 2002, NSIDC GGD318)
-%   Prepared\grid_<E.cellKm>km\   the static layers of alb_prepare.m
-%   E.cmip6Dir     the NEX-GDDP-CMIP6 warming tables of stage 2h (README.md there)
-%   Band dates come from the GDAL band descriptions 'dYYYYMMDD'.
-%
-% RUN
-%   Set the USER SETTINGS below and run the script. Stage 1 reads every daily file once and caches per-year sums in
-%   E.cacheDir (alb_YYYY.mat, cov_YYYY.mat, sw_YYYY.mat, blk_YYYY_FFF.mat; cached years are skipped unless
-%   E.redo = true). Stage 2 analyses the cache and keeps its results in eda_results.mat; stages 2b (eda_extra.mat), 2g
-%   and 2h take seconds to minutes. E.figuresOnly = true redraws the figures of E.figures and the tables from the cached
-%   results without reading the daily files. Needs the Mapping Toolbox and MATLAB R2021a or later; E.nWorkers > 0 uses
-%   the Parallel Computing Toolbox. At 1 km a first full run takes hours (stage 2 alone ~2 h). The history of changes
-%   and the test records up to 5 Nov 2026 are in the header of matlab\backup_2026-11-05_before_cleanup\alb_eda.m.
-% -------------------------------------------------------------------------
-
 clear; close all; clc;
 
 %% ======================= USER SETTINGS =======================
@@ -94,8 +6,10 @@ E.cellKm  = 1;                % ANALYSIS CELL SIZE (km): k x k pixels of the 1-k
                               % written by alb_prepare.m (C.aggs): the static layers come from
                               % Prepared\grid_<cellKm>km. Every folder, threshold and distance below
                               % follows from it (cellSettings).
-E.years   = 2000:2026;        % Albedo years read
-E.base    = [2003 2025];      % baseline of every statistic (complete Terra + Aqua years)
+E.years   = 2000:2025;        % Albedo years read
+E.base    = [2003 2025];      % baseline of every statistic (complete Terra + Aqua years; the paper period). Years
+                              % of E.years outside it (2000-2002, 2026) enter only tab01 and the five-year means
+                              % (fig07, tab09). Changing E.base or E.years needs a full run (E.figuresOnly = false)
 E.months  = 2:10;             % Feb..Oct
 E.seasons = {'MAM', 60, 151; 'JJA', 152, 243; 'SON', 244, 334};   % name, first and last day of year
 E.minCellDaysPx = 4;      % cell mean of a month and year: >= 4 valid days per pixel of the cell
@@ -165,10 +79,12 @@ E.outDir   = fullfile(E.root, 'EDA', sprintf('matlab_%dkm', E.cellKm));   % cons
 E.cacheDir = fullfile(E.outDir, 'cache');
 E.figDir   = fullfile(E.outDir, 'figures');
 E.tabDir   = fullfile(E.outDir, 'tables');
-E.redo        = false;    % true: recompute the cached years
+E.redo        = false;    % true: recompute the cached files of every year (hours)
+E.redoYears   = [];     % years whose cached files are recomputed on the next full run (E.figuresOnly = false),
+                          % e.g. a year whose daily files were updated; set it back to [] after that run
 E.figuresOnly = true;    % true: redraw figures and tables from eda_results.mat (and eda_extra.mat when it
                           % matches; no parallel pool)
-E.figVisible  = 'on';     % 'off' to draw the figures without showing them
+E.figVisible  = 'off';     % 'off' to draw the figures without showing them
 E.nWorkers    = 24;        % parallel workers (Parallel Computing Toolbox) for the per-year passes and the driver
                           % maps; 0 = serial. Without the toolbox the loops run serially. Results do not depend on
                           % it. Each worker needs ~2-3 GB (one 8-day cache file or one year of cells): lower it if
@@ -194,20 +110,21 @@ E.groupMetrics = {'Albedo', [1 7]; 'ndsi', [1 7]; 'ndvi', 4; 't2m', [1 4]; 'swe'
                           % annual metrics in the fig01 legends (numbers of cycleMetrics: 1 mean Mar-Oct, 2 spring
                           % peak = maximum Mar-Jun, 4 mean Jun-Aug, 7 half-melt date, 10 snow-free season, ...)
 E.cycleLegendFont = 10;   % font size (pt) of the fig01 legends
-E.figures     = 19;   % figures drawn: 1 (fig01 and the driver cycles), 2, 3, 7, 9, 16, 17, 18 (fig18a-f) and
+E.figures     = [1 2 18 19];   % figures drawn: 1 (fig01 and the driver cycles), 2, 3, 7, 9, 16, 17, 18 (fig18a-f) and
                           % 19 (fig19, fig19b, fig19c); 1:19 = all
 
-% input files: folder and file name (%d = year). Paths are joined with fullfile and
+% input files: folder and file name (%d = year); the raw inputs live in E.dataDir. Paths are joined with fullfile and
 % never used as a sprintf format (a backslash there starts an escape sequence).
-F.alb      = {fullfile(E.root, 'BlueSky_Daily_TIFFs_v4'),    'BlueSky_Albedo_daily_%d.tif'};
-F.qa       = {fullfile(E.root, 'BlueSky_Daily_QA_TIFFs_v4'), 'BlueSky_pctfull_daily_%d.tif'};
-F.ndsi     = {fullfile(E.root, 'SnowCover_Daily_TIFFs'),     'NDSI_SnowCover_MOD10A1_daily_%d.tif'};
-F.ndvi     = {fullfile(E.root, 'NDVI_Daily_TIFFs'),          'MOD09GA_NDVI_daily_%d.tif'};
-F.t2m      = {fullfile(E.root, 'ERA5_Daily_TIFFs'),          'ERA5_t2m_daily_%d.tif'};
-F.swe      = {fullfile(E.root, 'ERA5_Daily_TIFFs'),          'ERA5_swe_daily_%d.tif'};
-F.snowfall = {fullfile(E.root, 'ERA5_Daily_TIFFs'),          'ERA5_snowfall_daily_%d.tif'};
-F.ssrd     = {fullfile(E.root, 'ERA5_Daily_TIFFs'),          'ERA5_ssrd_daily_%d.tif'};
-F.topo     = fullfile(E.root, 'topography', 'ALOS_AW3D30_topography.tif');
+E.dataDir = fullfile(E.root, 'data');   % raw TIFF inputs, topography and ecoregions
+F.alb      = {fullfile(E.dataDir, 'BlueSky_Daily_TIFFs_v4'),    'BlueSky_albedo_daily_%d.tif'};
+F.qa       = {fullfile(E.dataDir, 'BlueSky_Daily_QA_TIFFs_v4'), 'BlueSky_pctfull_daily_%d.tif'};
+F.ndsi     = {fullfile(E.dataDir, 'SnowCover_Daily_TIFFs'),     'NDSI_SnowCover_MOD10A1_daily_%d.tif'};
+F.ndvi     = {fullfile(E.dataDir, 'NDVI_Daily_TIFFs'),          'MOD09GA_NDVI_daily_%d.tif'};
+F.t2m      = {fullfile(E.dataDir, 'ERA5_Daily_TIFFs'),          'ERA5_t2m_daily_%d.tif'};
+F.swe      = {fullfile(E.dataDir, 'ERA5_Daily_TIFFs'),          'ERA5_swe_daily_%d.tif'};
+F.snowfall = {fullfile(E.dataDir, 'ERA5_Daily_TIFFs'),          'ERA5_snowfall_daily_%d.tif'};
+F.ssrd     = {fullfile(E.dataDir, 'ERA5_Daily_TIFFs'),          'ERA5_ssrd_daily_%d.tif'};
+F.topo     = fullfile(E.dataDir, 'topography', 'ALOS_AW3D30_topography.tif');
 F.permafrost = 'C:\Users\aymane.ahajjam\Desktop\HighwayStability\data\raw\ggd318_map_circumarctic\permaice.shp';
 F.grid     = fullfile(E.root, 'Prepared', sprintf('grid_%dkm', E.cellKm));   % static layers of the cells
 
@@ -259,6 +176,12 @@ if E.figuresOnly
     assert(isfile(resFile), 'E.figuresOnly needs %s from an earlier run', resFile);
     L = load(resFile);  R = L.R;  G = L.G;  clear L
     assert(G.cellKm == E.cellKm, '%s holds %d-km results, E.cellKm is %d', resFile, G.cellKm, E.cellKm);
+    assert(isequal(R.years(:)', E.years(:)') && isequal(R.base(:)', E.base(:)'), ['%s was made with E.years = ' ...
+        '%s and E.base = %s: set them back, or set E.figuresOnly = false to recompute the results'], resFile, ...
+        sprintf('%d:%d', R.years(1), R.years(end)), mat2str(R.base));
+    if ~isempty(E.redoYears)
+        fprintf('  E.figuresOnly: E.redoYears (%s) waits for a full run (E.figuresOnly = false)\n', mat2str(E.redoYears));
+    end
     smp = samplePixels(G, E);
 else
     checkInputs(F, E, COV);
@@ -288,7 +211,7 @@ printSummary(R, E);
 % With E.figuresOnly, eda_extra.mat is reused when it was made from the same results and settings.
 t0 = tic;
 extraFile = fullfile(E.cacheDir, 'eda_extra.mat');  X = [];
-if E.figuresOnly && ~E.redo && isfile(extraFile)
+if E.figuresOnly && ~E.redo && ~any(ismember(E.redoYears, driverYears(E))) && isfile(extraFile)
     L = load(extraFile);
     if isfield(L.X, 'settings') && isequal(L.X.settings, extraSettings(E, R)), X = L.X; end
     clear L
@@ -833,7 +756,7 @@ function stage1Year(yr, F, G, smp, E, COV)
 % the cache files of one year
 baseYears = E.base(1):E.base(2);
 fa = fullfile(E.cacheDir, sprintf('alb_%d.mat', yr));
-if E.redo || ~cacheOk(fa, {'msum', 'mcnt', 'rsum', 'samp', 'months', 'cellKm', 'cacheVersion'}, E.cellKm)
+if redoYear(E, yr) || ~cacheOk(fa, {'msum', 'mcnt', 'rsum', 'samp', 'months', 'cellKm', 'cacheVersion'}, E.cellKm)
     if isfile(fa), fprintf('%d: replacing the cache file of an earlier alb_eda version\n', yr); end
     t0 = tic;
     S = passAlbedo(yr, F, G, smp, E);
@@ -843,27 +766,32 @@ if E.redo || ~cacheOk(fa, {'msum', 'mcnt', 'rsum', 'samp', 'months', 'cellKm', '
 end
 if ~ismember(yr, baseYears), return; end
 fc = fullfile(E.cacheDir, sprintf('cov_%d.mat', yr));
-if E.redo || ~cacheOk(fc, [COV, {'cellKm', 'cacheVersion'}], E.cellKm)
+if redoYear(E, yr) || ~cacheOk(fc, [COV, {'cellKm', 'cacheVersion'}], E.cellKm)
     t0 = tic;
     S = passCovariates(yr, F, G, smp, COV);
     saveStruct(fc, S);
     fprintf('%d covariates at the sample pixels (%.0f s)\n', yr, toc(t0));
 end
 fw = fullfile(E.cacheDir, sprintf('sw_%d.mat', yr));
-if E.redo || ~cacheOk(fw, {'inAll', 'nAll', 'cellKm', 'cacheVersion'}, E.cellKm)
+if redoYear(E, yr) || ~cacheOk(fw, {'inAll', 'nAll', 'cellKm', 'cacheVersion'}, E.cellKm)
     t0 = tic;
     S = passShortwave(yr, F, G);
     saveStruct(fw, S);
     fprintf('%d shortwave: %d days, %d ERA5-Land pixels, %d off-land pixel-days set to 0 ignored (%.0f s)\n', ...
         yr, S.nDays, S.nLand, S.zeroFilled, toc(t0));
 end
-if E.redo || ~blockCacheOk(E, G, yr)
+if redoYear(E, yr) || ~blockCacheOk(E, G, yr)
     t0 = tic;
     S = passBlocks(yr, F, G, E);
     saveBlocks(E, G, yr, S);
     fprintf('%d 8-day cell means of Albedo and drivers, %d cache files (%.0f s)\n', yr, ...
         ceil(numel(G.keep) / E.blkFileCells), toc(t0));
 end
+end
+
+function r = redoYear(E, yr)
+% true when the cached files of year yr are to be recomputed (E.redo: every year; E.redoYears: these years)
+r = E.redo || ismember(yr, E.redoYears);
 end
 
 function saveStruct(fp, S)
@@ -884,9 +812,9 @@ end
 end
 
 function need = driverNeed(E)
-% years of driverYears whose drv_YYYY.mat is missing or out of date (all of them with E.redo)
+% years of driverYears whose drv_YYYY.mat is missing or out of date (all of them with E.redo, and E.redoYears)
 yrs = driverYears(E);
-need = yrs(arrayfun(@(y) E.redo || ~cacheOk(drvFile(E, y), {'sum', 'cnt', 'vars', 'cellKm', 'cacheVersion'}, E.cellKm), yrs));
+need = yrs(arrayfun(@(y) redoYear(E, y) || ~cacheOk(drvFile(E, y), {'sum', 'cnt', 'vars', 'cellKm', 'cacheVersion'}, E.cellKm), yrs));
 end
 
 function driverDailyPass(F, G, E, COV, nw)
@@ -914,7 +842,7 @@ end
 
 function driverDailyYear(yr, F, G, E, COV)
 fp = drvFile(E, yr);
-if ~E.redo && cacheOk(fp, {'sum', 'cnt', 'vars', 'cellKm', 'cacheVersion'}, E.cellKm), return; end
+if ~redoYear(E, yr) && cacheOk(fp, {'sum', 'cnt', 'vars', 'cellKm', 'cacheVersion'}, E.cellKm), return; end
 t0 = tic;
 S = passDriverDaily(yr, F, G, COV);
 saveStruct(fp, S);
@@ -2168,7 +2096,7 @@ for m = 1:numel(DU.metKey)
             set(a, 'YTick', yt, 'YTickLabel', []);
         end
         if p==1
-            set(a, 'XTick', 2003:2025);
+            set(a, 'XTick', yb(1):yb(end));
         end
         panelTitle(a, names{j}, C, durPanelText(DU, j, m));
     end

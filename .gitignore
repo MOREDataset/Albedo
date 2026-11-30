@@ -1,0 +1,33 @@
+# The large inputs and intermediate files are not kept in the repository (see README.md).
+# The folders follow the layout the scripts expect, so a local copy of the data can sit in the same tree.
+
+# raw inputs (only the ecoregion shapefile is included)
+data/*
+!data/ecoregions_simplified/
+
+# made by alb_prepare.m
+Prepared/
+
+# made by alb_eda.m (the CSV tables are included, the per-cell GeoTIFFs are not)
+EDA/matlab_*/cache/
+EDA/matlab_*/figures/
+EDA/matlab_*/alb_eda_console.txt
+EDA/matlab_*/tables/*.tif
+
+# made by the CMIP6 scripts
+EDA/cmip6/parts/
+EDA/cmip6/*.npz
+__pycache__/
+
+# local folders of the working copy
+paper/
+archive/
+matlab/backups/
+
+# MATLAB, Python and system files
+*.asv
+*.mat
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini

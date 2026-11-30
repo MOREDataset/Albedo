@@ -17,7 +17,7 @@
 %   scales are 100-300 km and ERA5-Land is ~9 km. Hence: 5 km is the primary grid;
 %   10 km is produced in the same pass as a resolution check (C.aggs).
 %
-% INPUTS (under C.root; every raster is on the 1-km EPSG:3338 grid whose
+% INPUTS (under C.dataDir = C.root\data; every raster is on the 1-km EPSG:3338 grid whose
 % upper-left corner is (-706000, 2375000); the covariate files are one row and one
 % column larger than the albedo files and the top-left crop aligns)
 %   BlueSky_Daily_TIFFs_v4\BlueSky_albedo_daily_YYYY.tif   (GEE export v3, Oct 2026)
@@ -160,6 +160,7 @@ clear; clc;
 
 %% ======================= USER SETTINGS =======================
 C.root      = 'C:\Users\aymane.ahajjam\Desktop\Albedo';
+C.dataDir   = fullfile(C.root, 'data');       % raw TIFF inputs, topography and ecoregions
 C.outRoot   = fullfile(C.root, 'Prepared');   % full-inversion run: fullfile(C.root, 'Prepared_fullinv')
 C.years     = 2000:2026;       % 2000-2001 are Terra-only; Aqua joined MCD43 in mid-2002
 C.aggs      = [1];        %5 10   % km per grid cell; the first is the primary grid
@@ -183,25 +184,25 @@ C.opt = struct('bw', 6, 'minwt', 0.8, 'pre', [60 100], 'post', [165 200], ...
                'qhi', 85, 'qlo', 15, 'minamp', 0.05, 'minobs', 20);
 
 % variables: folder, file pattern, scale to physical units, valid raw range
-VAR.alb  = struct('dir', fullfile(C.root, 'BlueSky_Daily_TIFFs_v4'), ...
+VAR.alb  = struct('dir', fullfile(C.dataDir, 'BlueSky_Daily_TIFFs_v4'), ...
                   'pat', 'BlueSky_albedo_daily_%d.tif', 'scale', 1e-4, 'rawLo', 1, 'rawHi', 10000, ...
                   'fill', [0 -32768]);                    % albedo raw 0 is fill, not a black surface
-VAR.albqa = struct('dir', fullfile(C.root, 'BlueSky_Daily_QA_TIFFs_v4'), ...
+VAR.albqa = struct('dir', fullfile(C.dataDir, 'BlueSky_Daily_QA_TIFFs_v4'), ...
                   'pat', 'BlueSky_pctfull_daily_%d.tif', 'scale', 1, 'rawLo', 0, 'rawHi', 100, ...
                   'fill', 255);                           % % of the value's area from full inversions
-VAR.ndsi = struct('dir', fullfile(C.root, 'SnowCover_Daily_TIFFs'), ...
+VAR.ndsi = struct('dir', fullfile(C.dataDir, 'SnowCover_Daily_TIFFs'), ...
                   'pat', 'NDSI_SnowCover_MOD10A1_daily_%d.tif', 'scale', 0.01, 'rawLo', 0, 'rawHi', 100, ...
                   'fill', -32768);
-VAR.ssrd = struct('dir', fullfile(C.root, 'ERA5_Daily_TIFFs'), ...
+VAR.ssrd = struct('dir', fullfile(C.dataDir, 'ERA5_Daily_TIFFs'), ...
                   'pat', 'ERA5_ssrd_daily_%d.tif', 'scale', 0.002, 'rawLo', 0, 'rawHi', 25000, ...
                   'fill', -32768);                        % MJ m-2 d-1; 25000 raw = 50 MJ (> any daily sum)
 
-topoTif = fullfile(C.root, 'topography', 'ALOS_AW3D30_topography.tif');
+topoTif = fullfile(C.dataDir, 'topography', 'ALOS_AW3D30_topography.tif');
 gridOrigin = [-706000 2375000];   % m, upper-left corner of every input raster (EPSG:3338)
 gridCell   = 1000;                % m
 
 % ecoregions (settings of alb_ecoregions.m)
-E.shp        = fullfile(C.root, 'ecoregions_simplified', 'ecoregions_simplified.shp');
+E.shp        = fullfile(C.dataDir, 'ecoregions_simplified', 'ecoregions_simplified.shp');
 E.field      = 'LEVEL_2';
 E.shpCoords  = 'NAD27';        % 'NAD27' (coordinates as in the original coverage) or 'EPSG3338'
 E.nad27BBox  = [-2168805.5 410152.1875; 1532912.0 2378649.0];   % [xmin ymin; xmax ymax] of akecoregions
