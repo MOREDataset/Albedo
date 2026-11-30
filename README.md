@@ -1,6 +1,9 @@
 # A Multi-Decadal Analysis of Albedo Trends & Future Perspectives in Alaska
 
 Code and result tables for the study of daily blue-sky shortwave albedo over Alaska on a 1-km grid, 2003-2025.
+<p align="center">
+  <img src="AlaskaMap_ecoregions.jpg" alt="Spatial distribution of the nine Level-II ecoregions in Alaska, as defined by Nowacki et al. (2003). Colors distinguish the ecoregion classes, while the globe provides geographic context." />
+</p>
 
 ## Research questions
 
@@ -9,6 +12,9 @@ Code and result tables for the study of daily blue-sky shortwave albedo over Ala
 - **RQ2.** How are albedo anomalies associated with snow, temperature and vegetation across seasons and regions?
 - **RQ3.** How sensitive is seasonal albedo to interannual spring air-temperature variability, and what changes do
   mid-century CMIP6 warming scenarios imply?
+<p align="center">
+  <img src="Methods.jpg" alt="Overview of the proposed approach studying historical Albedo variability and temperature-scaled future scenarios across Alaska." />
+</p>
 
 Results are given for the nine Level-2 ecoregions of Alaska and for Alaska as a whole.
 
