@@ -1,0 +1,9 @@
+[
+ {"name": "p525_21oct", "files": "file_lists/files.json", "parts": "parts/hist_ssp245_ssp585_blocks05-25", "blocks": [5, 25], "years": [[2003, 2025], [2041, 2060]]},
+ {"name": "p2637_27oct", "files": "file_lists/files.json", "parts": "parts/hist_ssp245_ssp585_blocks26-37", "blocks": [26, 37], "years": [[2003, 2025], [2041, 2060]]},
+ {"name": "p525_ssp126_370", "files": "file_lists/files_ssp126_370.json", "parts": "parts/hist_ssp126_ssp370_blocks05-25", "blocks": [5, 25], "years": [[2003, 2025], [2041, 2060]]},
+ {"name": "p2637_ssp126_370", "files": "file_lists/files_ssp126_370.json", "parts": "parts/hist_ssp126_ssp370_blocks26-37", "blocks": [26, 37], "years": [[2003, 2025], [2041, 2060]]},
+ {"name": "runA", "files": "file_lists/runA_2031_2040_4scen.json", "parts": "parts/2031-2040_blocks05-37", "blocks": [5, 37], "years": [[2031, 2040]]},
+ {"name": "runB", "files": "file_lists/runB_2026_2030_ssp126_370.json", "parts": "parts/2026-2030_ssp126_ssp370_blocks12-19", "blocks": [12, 19], "years": [[2026, 2030]]},
+ {"name": "proj27oct", "files": "file_lists/files_2026_2040.json", "parts": "parts/2026-2040_ssp245_ssp585_blocks12-19", "blocks": [12, 19], "years": [[2026, 2040]]}
+]

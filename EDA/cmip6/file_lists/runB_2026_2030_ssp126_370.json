@@ -1,0 +1,2244 @@
+{
+ "ACCESS-CM2": {
+  "ssp126": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/ACCESS-CM2/ssp126/r1i1p1f1/tas/tas_day_ACCESS-CM2_ssp126_r1i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242433382,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/ACCESS-CM2/ssp126/r1i1p1f1/tas/tas_day_ACCESS-CM2_ssp126_r1i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242484246,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/ACCESS-CM2/ssp126/r1i1p1f1/tas/tas_day_ACCESS-CM2_ssp126_r1i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 243181868,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/ACCESS-CM2/ssp126/r1i1p1f1/tas/tas_day_ACCESS-CM2_ssp126_r1i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242537382,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/ACCESS-CM2/ssp126/r1i1p1f1/tas/tas_day_ACCESS-CM2_ssp126_r1i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242542603,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/ACCESS-CM2/ssp370/r1i1p1f1/tas/tas_day_ACCESS-CM2_ssp370_r1i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242550035,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/ACCESS-CM2/ssp370/r1i1p1f1/tas/tas_day_ACCESS-CM2_ssp370_r1i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242561786,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/ACCESS-CM2/ssp370/r1i1p1f1/tas/tas_day_ACCESS-CM2_ssp370_r1i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 243300175,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/ACCESS-CM2/ssp370/r1i1p1f1/tas/tas_day_ACCESS-CM2_ssp370_r1i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242542285,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/ACCESS-CM2/ssp370/r1i1p1f1/tas/tas_day_ACCESS-CM2_ssp370_r1i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242512117,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  }
+ },
+ "ACCESS-ESM1-5": {
+  "ssp126": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/ACCESS-ESM1-5/ssp126/r1i1p1f1/tas/tas_day_ACCESS-ESM1-5_ssp126_r1i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242505958,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/ACCESS-ESM1-5/ssp126/r1i1p1f1/tas/tas_day_ACCESS-ESM1-5_ssp126_r1i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242442159,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/ACCESS-ESM1-5/ssp126/r1i1p1f1/tas/tas_day_ACCESS-ESM1-5_ssp126_r1i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 243162026,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/ACCESS-ESM1-5/ssp126/r1i1p1f1/tas/tas_day_ACCESS-ESM1-5_ssp126_r1i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242506814,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/ACCESS-ESM1-5/ssp126/r1i1p1f1/tas/tas_day_ACCESS-ESM1-5_ssp126_r1i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242585477,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/ACCESS-ESM1-5/ssp370/r1i1p1f1/tas/tas_day_ACCESS-ESM1-5_ssp370_r1i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242542934,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/ACCESS-ESM1-5/ssp370/r1i1p1f1/tas/tas_day_ACCESS-ESM1-5_ssp370_r1i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242594355,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/ACCESS-ESM1-5/ssp370/r1i1p1f1/tas/tas_day_ACCESS-ESM1-5_ssp370_r1i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 243207934,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/ACCESS-ESM1-5/ssp370/r1i1p1f1/tas/tas_day_ACCESS-ESM1-5_ssp370_r1i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242559077,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/ACCESS-ESM1-5/ssp370/r1i1p1f1/tas/tas_day_ACCESS-ESM1-5_ssp370_r1i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242560891,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  }
+ },
+ "BCC-CSM2-MR": {
+  "ssp126": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/BCC-CSM2-MR/ssp126/r1i1p1f1/tas/tas_day_BCC-CSM2-MR_ssp126_r1i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242562653,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/BCC-CSM2-MR/ssp126/r1i1p1f1/tas/tas_day_BCC-CSM2-MR_ssp126_r1i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242534145,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/BCC-CSM2-MR/ssp126/r1i1p1f1/tas/tas_day_BCC-CSM2-MR_ssp126_r1i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 242557680,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/BCC-CSM2-MR/ssp126/r1i1p1f1/tas/tas_day_BCC-CSM2-MR_ssp126_r1i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242576255,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/BCC-CSM2-MR/ssp126/r1i1p1f1/tas/tas_day_BCC-CSM2-MR_ssp126_r1i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242514184,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/BCC-CSM2-MR/ssp370/r1i1p1f1/tas/tas_day_BCC-CSM2-MR_ssp370_r1i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242592201,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/BCC-CSM2-MR/ssp370/r1i1p1f1/tas/tas_day_BCC-CSM2-MR_ssp370_r1i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242514771,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/BCC-CSM2-MR/ssp370/r1i1p1f1/tas/tas_day_BCC-CSM2-MR_ssp370_r1i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 242461281,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/BCC-CSM2-MR/ssp370/r1i1p1f1/tas/tas_day_BCC-CSM2-MR_ssp370_r1i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242509966,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/BCC-CSM2-MR/ssp370/r1i1p1f1/tas/tas_day_BCC-CSM2-MR_ssp370_r1i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242525864,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  }
+ },
+ "CESM2": {
+  "ssp126": {
+   "variant": "r4i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/CESM2/ssp126/r4i1p1f1/tas/tas_day_CESM2_ssp126_r4i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 243945759,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/CESM2/ssp126/r4i1p1f1/tas/tas_day_CESM2_ssp126_r4i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 244029855,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/CESM2/ssp126/r4i1p1f1/tas/tas_day_CESM2_ssp126_r4i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 243987390,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/CESM2/ssp126/r4i1p1f1/tas/tas_day_CESM2_ssp126_r4i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 243952012,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/CESM2/ssp126/r4i1p1f1/tas/tas_day_CESM2_ssp126_r4i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 244000558,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": "r4i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/CESM2/ssp370/r4i1p1f1/tas/tas_day_CESM2_ssp370_r4i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 243943751,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/CESM2/ssp370/r4i1p1f1/tas/tas_day_CESM2_ssp370_r4i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 244012046,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/CESM2/ssp370/r4i1p1f1/tas/tas_day_CESM2_ssp370_r4i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 243943910,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/CESM2/ssp370/r4i1p1f1/tas/tas_day_CESM2_ssp370_r4i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 244019100,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/CESM2/ssp370/r4i1p1f1/tas/tas_day_CESM2_ssp370_r4i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 244097065,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  }
+ },
+ "CESM2-WACCM": {
+  "ssp126": {
+   "variant": null,
+   "files": {},
+   "missing": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030
+   ]
+  },
+  "ssp370": {
+   "variant": null,
+   "files": {},
+   "missing": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030
+   ]
+  }
+ },
+ "CMCC-ESM2": {
+  "ssp126": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/CMCC-ESM2/ssp126/r1i1p1f1/tas/tas_day_CMCC-ESM2_ssp126_r1i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242817327,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/CMCC-ESM2/ssp126/r1i1p1f1/tas/tas_day_CMCC-ESM2_ssp126_r1i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242920885,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/CMCC-ESM2/ssp126/r1i1p1f1/tas/tas_day_CMCC-ESM2_ssp126_r1i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 242986725,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/CMCC-ESM2/ssp126/r1i1p1f1/tas/tas_day_CMCC-ESM2_ssp126_r1i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242971565,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/CMCC-ESM2/ssp126/r1i1p1f1/tas/tas_day_CMCC-ESM2_ssp126_r1i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242940074,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/CMCC-ESM2/ssp370/r1i1p1f1/tas/tas_day_CMCC-ESM2_ssp370_r1i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 243115843,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/CMCC-ESM2/ssp370/r1i1p1f1/tas/tas_day_CMCC-ESM2_ssp370_r1i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242981063,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/CMCC-ESM2/ssp370/r1i1p1f1/tas/tas_day_CMCC-ESM2_ssp370_r1i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 242999977,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/CMCC-ESM2/ssp370/r1i1p1f1/tas/tas_day_CMCC-ESM2_ssp370_r1i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242833851,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/CMCC-ESM2/ssp370/r1i1p1f1/tas/tas_day_CMCC-ESM2_ssp370_r1i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242846847,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  }
+ },
+ "CNRM-CM6-1": {
+  "ssp126": {
+   "variant": "r1i1p1f2",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/CNRM-CM6-1/ssp126/r1i1p1f2/tas/tas_day_CNRM-CM6-1_ssp126_r1i1p1f2_gr_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242486080,
+     "grid": "gr"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/CNRM-CM6-1/ssp126/r1i1p1f2/tas/tas_day_CNRM-CM6-1_ssp126_r1i1p1f2_gr_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242443180,
+     "grid": "gr"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/CNRM-CM6-1/ssp126/r1i1p1f2/tas/tas_day_CNRM-CM6-1_ssp126_r1i1p1f2_gr_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 243123344,
+     "grid": "gr"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/CNRM-CM6-1/ssp126/r1i1p1f2/tas/tas_day_CNRM-CM6-1_ssp126_r1i1p1f2_gr_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242557630,
+     "grid": "gr"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/CNRM-CM6-1/ssp126/r1i1p1f2/tas/tas_day_CNRM-CM6-1_ssp126_r1i1p1f2_gr_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242592185,
+     "grid": "gr"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": "r1i1p1f2",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/CNRM-CM6-1/ssp370/r1i1p1f2/tas/tas_day_CNRM-CM6-1_ssp370_r1i1p1f2_gr_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242497836,
+     "grid": "gr"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/CNRM-CM6-1/ssp370/r1i1p1f2/tas/tas_day_CNRM-CM6-1_ssp370_r1i1p1f2_gr_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242603668,
+     "grid": "gr"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/CNRM-CM6-1/ssp370/r1i1p1f2/tas/tas_day_CNRM-CM6-1_ssp370_r1i1p1f2_gr_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 243271610,
+     "grid": "gr"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/CNRM-CM6-1/ssp370/r1i1p1f2/tas/tas_day_CNRM-CM6-1_ssp370_r1i1p1f2_gr_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242518506,
+     "grid": "gr"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/CNRM-CM6-1/ssp370/r1i1p1f2/tas/tas_day_CNRM-CM6-1_ssp370_r1i1p1f2_gr_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242548192,
+     "grid": "gr"
+    }
+   },
+   "missing": []
+  }
+ },
+ "CNRM-ESM2-1": {
+  "ssp126": {
+   "variant": "r1i1p1f2",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/CNRM-ESM2-1/ssp126/r1i1p1f2/tas/tas_day_CNRM-ESM2-1_ssp126_r1i1p1f2_gr_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242502498,
+     "grid": "gr"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/CNRM-ESM2-1/ssp126/r1i1p1f2/tas/tas_day_CNRM-ESM2-1_ssp126_r1i1p1f2_gr_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242582177,
+     "grid": "gr"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/CNRM-ESM2-1/ssp126/r1i1p1f2/tas/tas_day_CNRM-ESM2-1_ssp126_r1i1p1f2_gr_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 243165736,
+     "grid": "gr"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/CNRM-ESM2-1/ssp126/r1i1p1f2/tas/tas_day_CNRM-ESM2-1_ssp126_r1i1p1f2_gr_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242551105,
+     "grid": "gr"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/CNRM-ESM2-1/ssp126/r1i1p1f2/tas/tas_day_CNRM-ESM2-1_ssp126_r1i1p1f2_gr_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242589871,
+     "grid": "gr"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": "r1i1p1f2",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/CNRM-ESM2-1/ssp370/r1i1p1f2/tas/tas_day_CNRM-ESM2-1_ssp370_r1i1p1f2_gr_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242525021,
+     "grid": "gr"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/CNRM-ESM2-1/ssp370/r1i1p1f2/tas/tas_day_CNRM-ESM2-1_ssp370_r1i1p1f2_gr_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242436946,
+     "grid": "gr"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/CNRM-ESM2-1/ssp370/r1i1p1f2/tas/tas_day_CNRM-ESM2-1_ssp370_r1i1p1f2_gr_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 243252540,
+     "grid": "gr"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/CNRM-ESM2-1/ssp370/r1i1p1f2/tas/tas_day_CNRM-ESM2-1_ssp370_r1i1p1f2_gr_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242577896,
+     "grid": "gr"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/CNRM-ESM2-1/ssp370/r1i1p1f2/tas/tas_day_CNRM-ESM2-1_ssp370_r1i1p1f2_gr_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242512730,
+     "grid": "gr"
+    }
+   },
+   "missing": []
+  }
+ },
+ "CanESM5": {
+  "ssp126": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/CanESM5/ssp126/r1i1p1f1/tas/tas_day_CanESM5_ssp126_r1i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242101073,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/CanESM5/ssp126/r1i1p1f1/tas/tas_day_CanESM5_ssp126_r1i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242193275,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/CanESM5/ssp126/r1i1p1f1/tas/tas_day_CanESM5_ssp126_r1i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 242083035,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/CanESM5/ssp126/r1i1p1f1/tas/tas_day_CanESM5_ssp126_r1i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242114736,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/CanESM5/ssp126/r1i1p1f1/tas/tas_day_CanESM5_ssp126_r1i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242090076,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/CanESM5/ssp370/r1i1p1f1/tas/tas_day_CanESM5_ssp370_r1i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242008313,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/CanESM5/ssp370/r1i1p1f1/tas/tas_day_CanESM5_ssp370_r1i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242149224,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/CanESM5/ssp370/r1i1p1f1/tas/tas_day_CanESM5_ssp370_r1i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 242094585,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/CanESM5/ssp370/r1i1p1f1/tas/tas_day_CanESM5_ssp370_r1i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242086531,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/CanESM5/ssp370/r1i1p1f1/tas/tas_day_CanESM5_ssp370_r1i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242032338,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  }
+ },
+ "EC-Earth3": {
+  "ssp126": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/EC-Earth3/ssp126/r1i1p1f1/tas/tas_day_EC-Earth3_ssp126_r1i1p1f1_gr_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242810973,
+     "grid": "gr"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/EC-Earth3/ssp126/r1i1p1f1/tas/tas_day_EC-Earth3_ssp126_r1i1p1f1_gr_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242866549,
+     "grid": "gr"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/EC-Earth3/ssp126/r1i1p1f1/tas/tas_day_EC-Earth3_ssp126_r1i1p1f1_gr_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 243714874,
+     "grid": "gr"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/EC-Earth3/ssp126/r1i1p1f1/tas/tas_day_EC-Earth3_ssp126_r1i1p1f1_gr_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242803002,
+     "grid": "gr"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/EC-Earth3/ssp126/r1i1p1f1/tas/tas_day_EC-Earth3_ssp126_r1i1p1f1_gr_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242838347,
+     "grid": "gr"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/EC-Earth3/ssp370/r1i1p1f1/tas/tas_day_EC-Earth3_ssp370_r1i1p1f1_gr_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242908204,
+     "grid": "gr"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/EC-Earth3/ssp370/r1i1p1f1/tas/tas_day_EC-Earth3_ssp370_r1i1p1f1_gr_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242890638,
+     "grid": "gr"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/EC-Earth3/ssp370/r1i1p1f1/tas/tas_day_EC-Earth3_ssp370_r1i1p1f1_gr_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 243481835,
+     "grid": "gr"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/EC-Earth3/ssp370/r1i1p1f1/tas/tas_day_EC-Earth3_ssp370_r1i1p1f1_gr_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242814631,
+     "grid": "gr"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/EC-Earth3/ssp370/r1i1p1f1/tas/tas_day_EC-Earth3_ssp370_r1i1p1f1_gr_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242878578,
+     "grid": "gr"
+    }
+   },
+   "missing": []
+  }
+ },
+ "EC-Earth3-Veg-LR": {
+  "ssp126": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/EC-Earth3-Veg-LR/ssp126/r1i1p1f1/tas/tas_day_EC-Earth3-Veg-LR_ssp126_r1i1p1f1_gr_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242682857,
+     "grid": "gr"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/EC-Earth3-Veg-LR/ssp126/r1i1p1f1/tas/tas_day_EC-Earth3-Veg-LR_ssp126_r1i1p1f1_gr_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242658260,
+     "grid": "gr"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/EC-Earth3-Veg-LR/ssp126/r1i1p1f1/tas/tas_day_EC-Earth3-Veg-LR_ssp126_r1i1p1f1_gr_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 243340750,
+     "grid": "gr"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/EC-Earth3-Veg-LR/ssp126/r1i1p1f1/tas/tas_day_EC-Earth3-Veg-LR_ssp126_r1i1p1f1_gr_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242698189,
+     "grid": "gr"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/EC-Earth3-Veg-LR/ssp126/r1i1p1f1/tas/tas_day_EC-Earth3-Veg-LR_ssp126_r1i1p1f1_gr_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242718651,
+     "grid": "gr"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/EC-Earth3-Veg-LR/ssp370/r1i1p1f1/tas/tas_day_EC-Earth3-Veg-LR_ssp370_r1i1p1f1_gr_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242630245,
+     "grid": "gr"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/EC-Earth3-Veg-LR/ssp370/r1i1p1f1/tas/tas_day_EC-Earth3-Veg-LR_ssp370_r1i1p1f1_gr_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242781724,
+     "grid": "gr"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/EC-Earth3-Veg-LR/ssp370/r1i1p1f1/tas/tas_day_EC-Earth3-Veg-LR_ssp370_r1i1p1f1_gr_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 243455331,
+     "grid": "gr"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/EC-Earth3-Veg-LR/ssp370/r1i1p1f1/tas/tas_day_EC-Earth3-Veg-LR_ssp370_r1i1p1f1_gr_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242663451,
+     "grid": "gr"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/EC-Earth3-Veg-LR/ssp370/r1i1p1f1/tas/tas_day_EC-Earth3-Veg-LR_ssp370_r1i1p1f1_gr_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242588177,
+     "grid": "gr"
+    }
+   },
+   "missing": []
+  }
+ },
+ "FGOALS-g3": {
+  "ssp126": {
+   "variant": "r3i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/FGOALS-g3/ssp126/r3i1p1f1/tas/tas_day_FGOALS-g3_ssp126_r3i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242688879,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/FGOALS-g3/ssp126/r3i1p1f1/tas/tas_day_FGOALS-g3_ssp126_r3i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242648239,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/FGOALS-g3/ssp126/r3i1p1f1/tas/tas_day_FGOALS-g3_ssp126_r3i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 242617795,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/FGOALS-g3/ssp126/r3i1p1f1/tas/tas_day_FGOALS-g3_ssp126_r3i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242691143,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/FGOALS-g3/ssp126/r3i1p1f1/tas/tas_day_FGOALS-g3_ssp126_r3i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242656405,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": "r3i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/FGOALS-g3/ssp370/r3i1p1f1/tas/tas_day_FGOALS-g3_ssp370_r3i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242641928,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/FGOALS-g3/ssp370/r3i1p1f1/tas/tas_day_FGOALS-g3_ssp370_r3i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242607223,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/FGOALS-g3/ssp370/r3i1p1f1/tas/tas_day_FGOALS-g3_ssp370_r3i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 242624163,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/FGOALS-g3/ssp370/r3i1p1f1/tas/tas_day_FGOALS-g3_ssp370_r3i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242623298,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/FGOALS-g3/ssp370/r3i1p1f1/tas/tas_day_FGOALS-g3_ssp370_r3i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242644250,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  }
+ },
+ "GFDL-CM4": {
+  "ssp126": {
+   "variant": null,
+   "files": {},
+   "missing": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030
+   ]
+  },
+  "ssp370": {
+   "variant": null,
+   "files": {},
+   "missing": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030
+   ]
+  }
+ },
+ "GFDL-ESM4": {
+  "ssp126": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/GFDL-ESM4/ssp126/r1i1p1f1/tas/tas_day_GFDL-ESM4_ssp126_r1i1p1f1_gr1_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242922571,
+     "grid": "gr1"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/GFDL-ESM4/ssp126/r1i1p1f1/tas/tas_day_GFDL-ESM4_ssp126_r1i1p1f1_gr1_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242758261,
+     "grid": "gr1"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/GFDL-ESM4/ssp126/r1i1p1f1/tas/tas_day_GFDL-ESM4_ssp126_r1i1p1f1_gr1_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 242766386,
+     "grid": "gr1"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/GFDL-ESM4/ssp126/r1i1p1f1/tas/tas_day_GFDL-ESM4_ssp126_r1i1p1f1_gr1_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242828571,
+     "grid": "gr1"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/GFDL-ESM4/ssp126/r1i1p1f1/tas/tas_day_GFDL-ESM4_ssp126_r1i1p1f1_gr1_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242803834,
+     "grid": "gr1"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/GFDL-ESM4/ssp370/r1i1p1f1/tas/tas_day_GFDL-ESM4_ssp370_r1i1p1f1_gr1_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242810052,
+     "grid": "gr1"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/GFDL-ESM4/ssp370/r1i1p1f1/tas/tas_day_GFDL-ESM4_ssp370_r1i1p1f1_gr1_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242874987,
+     "grid": "gr1"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/GFDL-ESM4/ssp370/r1i1p1f1/tas/tas_day_GFDL-ESM4_ssp370_r1i1p1f1_gr1_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 242875999,
+     "grid": "gr1"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/GFDL-ESM4/ssp370/r1i1p1f1/tas/tas_day_GFDL-ESM4_ssp370_r1i1p1f1_gr1_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242958715,
+     "grid": "gr1"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/GFDL-ESM4/ssp370/r1i1p1f1/tas/tas_day_GFDL-ESM4_ssp370_r1i1p1f1_gr1_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242885744,
+     "grid": "gr1"
+    }
+   },
+   "missing": []
+  }
+ },
+ "GISS-E2-1-G": {
+  "ssp126": {
+   "variant": "r1i1p1f2",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/GISS-E2-1-G/ssp126/r1i1p1f2/tas/tas_day_GISS-E2-1-G_ssp126_r1i1p1f2_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242306240,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/GISS-E2-1-G/ssp126/r1i1p1f2/tas/tas_day_GISS-E2-1-G_ssp126_r1i1p1f2_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242282555,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/GISS-E2-1-G/ssp126/r1i1p1f2/tas/tas_day_GISS-E2-1-G_ssp126_r1i1p1f2_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 242342061,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/GISS-E2-1-G/ssp126/r1i1p1f2/tas/tas_day_GISS-E2-1-G_ssp126_r1i1p1f2_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242377025,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/GISS-E2-1-G/ssp126/r1i1p1f2/tas/tas_day_GISS-E2-1-G_ssp126_r1i1p1f2_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242278607,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": "r1i1p1f2",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/GISS-E2-1-G/ssp370/r1i1p1f2/tas/tas_day_GISS-E2-1-G_ssp370_r1i1p1f2_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242395691,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/GISS-E2-1-G/ssp370/r1i1p1f2/tas/tas_day_GISS-E2-1-G_ssp370_r1i1p1f2_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242375057,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/GISS-E2-1-G/ssp370/r1i1p1f2/tas/tas_day_GISS-E2-1-G_ssp370_r1i1p1f2_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 242368976,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/GISS-E2-1-G/ssp370/r1i1p1f2/tas/tas_day_GISS-E2-1-G_ssp370_r1i1p1f2_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242346670,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/GISS-E2-1-G/ssp370/r1i1p1f2/tas/tas_day_GISS-E2-1-G_ssp370_r1i1p1f2_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242314217,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  }
+ },
+ "HadGEM3-GC31-LL": {
+  "ssp126": {
+   "variant": "r1i1p1f3",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/HadGEM3-GC31-LL/ssp126/r1i1p1f3/tas/tas_day_HadGEM3-GC31-LL_ssp126_r1i1p1f3_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 239299580,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/HadGEM3-GC31-LL/ssp126/r1i1p1f3/tas/tas_day_HadGEM3-GC31-LL_ssp126_r1i1p1f3_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 239250524,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/HadGEM3-GC31-LL/ssp126/r1i1p1f3/tas/tas_day_HadGEM3-GC31-LL_ssp126_r1i1p1f3_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 239078583,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/HadGEM3-GC31-LL/ssp126/r1i1p1f3/tas/tas_day_HadGEM3-GC31-LL_ssp126_r1i1p1f3_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 239155860,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/HadGEM3-GC31-LL/ssp126/r1i1p1f3/tas/tas_day_HadGEM3-GC31-LL_ssp126_r1i1p1f3_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 239248512,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": null,
+   "files": {},
+   "missing": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030
+   ]
+  }
+ },
+ "HadGEM3-GC31-MM": {
+  "ssp126": {
+   "variant": "r1i1p1f3",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/HadGEM3-GC31-MM/ssp126/r1i1p1f3/tas/tas_day_HadGEM3-GC31-MM_ssp126_r1i1p1f3_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 240445451,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/HadGEM3-GC31-MM/ssp126/r1i1p1f3/tas/tas_day_HadGEM3-GC31-MM_ssp126_r1i1p1f3_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 240274505,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/HadGEM3-GC31-MM/ssp126/r1i1p1f3/tas/tas_day_HadGEM3-GC31-MM_ssp126_r1i1p1f3_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 240406437,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/HadGEM3-GC31-MM/ssp126/r1i1p1f3/tas/tas_day_HadGEM3-GC31-MM_ssp126_r1i1p1f3_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 240359394,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/HadGEM3-GC31-MM/ssp126/r1i1p1f3/tas/tas_day_HadGEM3-GC31-MM_ssp126_r1i1p1f3_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 240258990,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": null,
+   "files": {},
+   "missing": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030
+   ]
+  }
+ },
+ "IITM-ESM": {
+  "ssp126": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/IITM-ESM/ssp126/r1i1p1f1/tas/tas_day_IITM-ESM_ssp126_r1i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 243698936,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/IITM-ESM/ssp126/r1i1p1f1/tas/tas_day_IITM-ESM_ssp126_r1i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 243684830,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/IITM-ESM/ssp126/r1i1p1f1/tas/tas_day_IITM-ESM_ssp126_r1i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 244332090,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/IITM-ESM/ssp126/r1i1p1f1/tas/tas_day_IITM-ESM_ssp126_r1i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 243729384,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/IITM-ESM/ssp126/r1i1p1f1/tas/tas_day_IITM-ESM_ssp126_r1i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242913558,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/IITM-ESM/ssp370/r1i1p1f1/tas/tas_day_IITM-ESM_ssp370_r1i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 243750716,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/IITM-ESM/ssp370/r1i1p1f1/tas/tas_day_IITM-ESM_ssp370_r1i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 243715608,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/IITM-ESM/ssp370/r1i1p1f1/tas/tas_day_IITM-ESM_ssp370_r1i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 244305798,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/IITM-ESM/ssp370/r1i1p1f1/tas/tas_day_IITM-ESM_ssp370_r1i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 243686958,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/IITM-ESM/ssp370/r1i1p1f1/tas/tas_day_IITM-ESM_ssp370_r1i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242957126,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  }
+ },
+ "INM-CM4-8": {
+  "ssp126": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/INM-CM4-8/ssp126/r1i1p1f1/tas/tas_day_INM-CM4-8_ssp126_r1i1p1f1_gr1_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242717874,
+     "grid": "gr1"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/INM-CM4-8/ssp126/r1i1p1f1/tas/tas_day_INM-CM4-8_ssp126_r1i1p1f1_gr1_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242795447,
+     "grid": "gr1"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/INM-CM4-8/ssp126/r1i1p1f1/tas/tas_day_INM-CM4-8_ssp126_r1i1p1f1_gr1_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 242761089,
+     "grid": "gr1"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/INM-CM4-8/ssp126/r1i1p1f1/tas/tas_day_INM-CM4-8_ssp126_r1i1p1f1_gr1_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242716747,
+     "grid": "gr1"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/INM-CM4-8/ssp126/r1i1p1f1/tas/tas_day_INM-CM4-8_ssp126_r1i1p1f1_gr1_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242696585,
+     "grid": "gr1"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/INM-CM4-8/ssp370/r1i1p1f1/tas/tas_day_INM-CM4-8_ssp370_r1i1p1f1_gr1_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242679439,
+     "grid": "gr1"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/INM-CM4-8/ssp370/r1i1p1f1/tas/tas_day_INM-CM4-8_ssp370_r1i1p1f1_gr1_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242803619,
+     "grid": "gr1"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/INM-CM4-8/ssp370/r1i1p1f1/tas/tas_day_INM-CM4-8_ssp370_r1i1p1f1_gr1_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 242750655,
+     "grid": "gr1"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/INM-CM4-8/ssp370/r1i1p1f1/tas/tas_day_INM-CM4-8_ssp370_r1i1p1f1_gr1_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242699548,
+     "grid": "gr1"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/INM-CM4-8/ssp370/r1i1p1f1/tas/tas_day_INM-CM4-8_ssp370_r1i1p1f1_gr1_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242747523,
+     "grid": "gr1"
+    }
+   },
+   "missing": []
+  }
+ },
+ "INM-CM5-0": {
+  "ssp126": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/INM-CM5-0/ssp126/r1i1p1f1/tas/tas_day_INM-CM5-0_ssp126_r1i1p1f1_gr1_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242641785,
+     "grid": "gr1"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/INM-CM5-0/ssp126/r1i1p1f1/tas/tas_day_INM-CM5-0_ssp126_r1i1p1f1_gr1_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242560419,
+     "grid": "gr1"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/INM-CM5-0/ssp126/r1i1p1f1/tas/tas_day_INM-CM5-0_ssp126_r1i1p1f1_gr1_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 242623647,
+     "grid": "gr1"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/INM-CM5-0/ssp126/r1i1p1f1/tas/tas_day_INM-CM5-0_ssp126_r1i1p1f1_gr1_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242589534,
+     "grid": "gr1"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/INM-CM5-0/ssp126/r1i1p1f1/tas/tas_day_INM-CM5-0_ssp126_r1i1p1f1_gr1_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242689937,
+     "grid": "gr1"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/INM-CM5-0/ssp370/r1i1p1f1/tas/tas_day_INM-CM5-0_ssp370_r1i1p1f1_gr1_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242726339,
+     "grid": "gr1"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/INM-CM5-0/ssp370/r1i1p1f1/tas/tas_day_INM-CM5-0_ssp370_r1i1p1f1_gr1_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242703282,
+     "grid": "gr1"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/INM-CM5-0/ssp370/r1i1p1f1/tas/tas_day_INM-CM5-0_ssp370_r1i1p1f1_gr1_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 242758846,
+     "grid": "gr1"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/INM-CM5-0/ssp370/r1i1p1f1/tas/tas_day_INM-CM5-0_ssp370_r1i1p1f1_gr1_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242507596,
+     "grid": "gr1"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/INM-CM5-0/ssp370/r1i1p1f1/tas/tas_day_INM-CM5-0_ssp370_r1i1p1f1_gr1_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242588322,
+     "grid": "gr1"
+    }
+   },
+   "missing": []
+  }
+ },
+ "IPSL-CM6A-LR": {
+  "ssp126": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/IPSL-CM6A-LR/ssp126/r1i1p1f1/tas/tas_day_IPSL-CM6A-LR_ssp126_r1i1p1f1_gr_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242558975,
+     "grid": "gr"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/IPSL-CM6A-LR/ssp126/r1i1p1f1/tas/tas_day_IPSL-CM6A-LR_ssp126_r1i1p1f1_gr_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242592958,
+     "grid": "gr"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/IPSL-CM6A-LR/ssp126/r1i1p1f1/tas/tas_day_IPSL-CM6A-LR_ssp126_r1i1p1f1_gr_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 243138378,
+     "grid": "gr"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/IPSL-CM6A-LR/ssp126/r1i1p1f1/tas/tas_day_IPSL-CM6A-LR_ssp126_r1i1p1f1_gr_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242473719,
+     "grid": "gr"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/IPSL-CM6A-LR/ssp126/r1i1p1f1/tas/tas_day_IPSL-CM6A-LR_ssp126_r1i1p1f1_gr_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242450617,
+     "grid": "gr"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/IPSL-CM6A-LR/ssp370/r1i1p1f1/tas/tas_day_IPSL-CM6A-LR_ssp370_r1i1p1f1_gr_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242465509,
+     "grid": "gr"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/IPSL-CM6A-LR/ssp370/r1i1p1f1/tas/tas_day_IPSL-CM6A-LR_ssp370_r1i1p1f1_gr_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242490980,
+     "grid": "gr"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/IPSL-CM6A-LR/ssp370/r1i1p1f1/tas/tas_day_IPSL-CM6A-LR_ssp370_r1i1p1f1_gr_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 243188360,
+     "grid": "gr"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/IPSL-CM6A-LR/ssp370/r1i1p1f1/tas/tas_day_IPSL-CM6A-LR_ssp370_r1i1p1f1_gr_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242475756,
+     "grid": "gr"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/IPSL-CM6A-LR/ssp370/r1i1p1f1/tas/tas_day_IPSL-CM6A-LR_ssp370_r1i1p1f1_gr_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242545519,
+     "grid": "gr"
+    }
+   },
+   "missing": []
+  }
+ },
+ "KACE-1-0-G": {
+  "ssp126": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/KACE-1-0-G/ssp126/r1i1p1f1/tas/tas_day_KACE-1-0-G_ssp126_r1i1p1f1_gr_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 239275317,
+     "grid": "gr"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/KACE-1-0-G/ssp126/r1i1p1f1/tas/tas_day_KACE-1-0-G_ssp126_r1i1p1f1_gr_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 239298274,
+     "grid": "gr"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/KACE-1-0-G/ssp126/r1i1p1f1/tas/tas_day_KACE-1-0-G_ssp126_r1i1p1f1_gr_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 239186236,
+     "grid": "gr"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/KACE-1-0-G/ssp126/r1i1p1f1/tas/tas_day_KACE-1-0-G_ssp126_r1i1p1f1_gr_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 239239109,
+     "grid": "gr"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/KACE-1-0-G/ssp126/r1i1p1f1/tas/tas_day_KACE-1-0-G_ssp126_r1i1p1f1_gr_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 239293606,
+     "grid": "gr"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/KACE-1-0-G/ssp370/r1i1p1f1/tas/tas_day_KACE-1-0-G_ssp370_r1i1p1f1_gr_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 239282716,
+     "grid": "gr"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/KACE-1-0-G/ssp370/r1i1p1f1/tas/tas_day_KACE-1-0-G_ssp370_r1i1p1f1_gr_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 239235927,
+     "grid": "gr"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/KACE-1-0-G/ssp370/r1i1p1f1/tas/tas_day_KACE-1-0-G_ssp370_r1i1p1f1_gr_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 239280818,
+     "grid": "gr"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/KACE-1-0-G/ssp370/r1i1p1f1/tas/tas_day_KACE-1-0-G_ssp370_r1i1p1f1_gr_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 239219097,
+     "grid": "gr"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/KACE-1-0-G/ssp370/r1i1p1f1/tas/tas_day_KACE-1-0-G_ssp370_r1i1p1f1_gr_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 239271150,
+     "grid": "gr"
+    }
+   },
+   "missing": []
+  }
+ },
+ "KIOST-ESM": {
+  "ssp126": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/KIOST-ESM/ssp126/r1i1p1f1/tas/tas_day_KIOST-ESM_ssp126_r1i1p1f1_gr1_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242251006,
+     "grid": "gr1"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/KIOST-ESM/ssp126/r1i1p1f1/tas/tas_day_KIOST-ESM_ssp126_r1i1p1f1_gr1_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242147090,
+     "grid": "gr1"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/KIOST-ESM/ssp126/r1i1p1f1/tas/tas_day_KIOST-ESM_ssp126_r1i1p1f1_gr1_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 242269276,
+     "grid": "gr1"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/KIOST-ESM/ssp126/r1i1p1f1/tas/tas_day_KIOST-ESM_ssp126_r1i1p1f1_gr1_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242246697,
+     "grid": "gr1"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/KIOST-ESM/ssp126/r1i1p1f1/tas/tas_day_KIOST-ESM_ssp126_r1i1p1f1_gr1_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242258365,
+     "grid": "gr1"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": null,
+   "files": {},
+   "missing": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030
+   ]
+  }
+ },
+ "MIROC-ES2L": {
+  "ssp126": {
+   "variant": "r1i1p1f2",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/MIROC-ES2L/ssp126/r1i1p1f2/tas/tas_day_MIROC-ES2L_ssp126_r1i1p1f2_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 241811966,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/MIROC-ES2L/ssp126/r1i1p1f2/tas/tas_day_MIROC-ES2L_ssp126_r1i1p1f2_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 241866501,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/MIROC-ES2L/ssp126/r1i1p1f2/tas/tas_day_MIROC-ES2L_ssp126_r1i1p1f2_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 242539408,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/MIROC-ES2L/ssp126/r1i1p1f2/tas/tas_day_MIROC-ES2L_ssp126_r1i1p1f2_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 241806257,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/MIROC-ES2L/ssp126/r1i1p1f2/tas/tas_day_MIROC-ES2L_ssp126_r1i1p1f2_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 241740696,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": "r1i1p1f2",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/MIROC-ES2L/ssp370/r1i1p1f2/tas/tas_day_MIROC-ES2L_ssp370_r1i1p1f2_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 241789770,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/MIROC-ES2L/ssp370/r1i1p1f2/tas/tas_day_MIROC-ES2L_ssp370_r1i1p1f2_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 241842718,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/MIROC-ES2L/ssp370/r1i1p1f2/tas/tas_day_MIROC-ES2L_ssp370_r1i1p1f2_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 242527506,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/MIROC-ES2L/ssp370/r1i1p1f2/tas/tas_day_MIROC-ES2L_ssp370_r1i1p1f2_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 241805988,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/MIROC-ES2L/ssp370/r1i1p1f2/tas/tas_day_MIROC-ES2L_ssp370_r1i1p1f2_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 241817572,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  }
+ },
+ "MIROC6": {
+  "ssp126": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/MIROC6/ssp126/r1i1p1f1/tas/tas_day_MIROC6_ssp126_r1i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242443965,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/MIROC6/ssp126/r1i1p1f1/tas/tas_day_MIROC6_ssp126_r1i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242379535,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/MIROC6/ssp126/r1i1p1f1/tas/tas_day_MIROC6_ssp126_r1i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 243092711,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/MIROC6/ssp126/r1i1p1f1/tas/tas_day_MIROC6_ssp126_r1i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242410895,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/MIROC6/ssp126/r1i1p1f1/tas/tas_day_MIROC6_ssp126_r1i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242416836,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/MIROC6/ssp370/r1i1p1f1/tas/tas_day_MIROC6_ssp370_r1i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242364021,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/MIROC6/ssp370/r1i1p1f1/tas/tas_day_MIROC6_ssp370_r1i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242440054,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/MIROC6/ssp370/r1i1p1f1/tas/tas_day_MIROC6_ssp370_r1i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 242976651,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/MIROC6/ssp370/r1i1p1f1/tas/tas_day_MIROC6_ssp370_r1i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242466586,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/MIROC6/ssp370/r1i1p1f1/tas/tas_day_MIROC6_ssp370_r1i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242388295,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  }
+ },
+ "MPI-ESM1-2-HR": {
+  "ssp126": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-HR/ssp126/r1i1p1f1/tas/tas_day_MPI-ESM1-2-HR_ssp126_r1i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 243028100,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-HR/ssp126/r1i1p1f1/tas/tas_day_MPI-ESM1-2-HR_ssp126_r1i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 243002263,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-HR/ssp126/r1i1p1f1/tas/tas_day_MPI-ESM1-2-HR_ssp126_r1i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 243650575,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-HR/ssp126/r1i1p1f1/tas/tas_day_MPI-ESM1-2-HR_ssp126_r1i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 243138652,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-HR/ssp126/r1i1p1f1/tas/tas_day_MPI-ESM1-2-HR_ssp126_r1i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 243037384,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-HR/ssp370/r1i1p1f1/tas/tas_day_MPI-ESM1-2-HR_ssp370_r1i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 243025447,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-HR/ssp370/r1i1p1f1/tas/tas_day_MPI-ESM1-2-HR_ssp370_r1i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 243196341,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-HR/ssp370/r1i1p1f1/tas/tas_day_MPI-ESM1-2-HR_ssp370_r1i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 243683739,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-HR/ssp370/r1i1p1f1/tas/tas_day_MPI-ESM1-2-HR_ssp370_r1i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242935016,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-HR/ssp370/r1i1p1f1/tas/tas_day_MPI-ESM1-2-HR_ssp370_r1i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 243010991,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  }
+ },
+ "MPI-ESM1-2-LR": {
+  "ssp126": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-LR/ssp126/r1i1p1f1/tas/tas_day_MPI-ESM1-2-LR_ssp126_r1i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242410214,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-LR/ssp126/r1i1p1f1/tas/tas_day_MPI-ESM1-2-LR_ssp126_r1i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242336915,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-LR/ssp126/r1i1p1f1/tas/tas_day_MPI-ESM1-2-LR_ssp126_r1i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 242987338,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-LR/ssp126/r1i1p1f1/tas/tas_day_MPI-ESM1-2-LR_ssp126_r1i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242320099,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-LR/ssp126/r1i1p1f1/tas/tas_day_MPI-ESM1-2-LR_ssp126_r1i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242368500,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-LR/ssp370/r1i1p1f1/tas/tas_day_MPI-ESM1-2-LR_ssp370_r1i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242261347,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-LR/ssp370/r1i1p1f1/tas/tas_day_MPI-ESM1-2-LR_ssp370_r1i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242315838,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-LR/ssp370/r1i1p1f1/tas/tas_day_MPI-ESM1-2-LR_ssp370_r1i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 243007643,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-LR/ssp370/r1i1p1f1/tas/tas_day_MPI-ESM1-2-LR_ssp370_r1i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242317567,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/MPI-ESM1-2-LR/ssp370/r1i1p1f1/tas/tas_day_MPI-ESM1-2-LR_ssp370_r1i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242314910,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  }
+ },
+ "MRI-ESM2-0": {
+  "ssp126": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/MRI-ESM2-0/ssp126/r1i1p1f1/tas/tas_day_MRI-ESM2-0_ssp126_r1i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242611607,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/MRI-ESM2-0/ssp126/r1i1p1f1/tas/tas_day_MRI-ESM2-0_ssp126_r1i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242506374,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/MRI-ESM2-0/ssp126/r1i1p1f1/tas/tas_day_MRI-ESM2-0_ssp126_r1i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 243174731,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/MRI-ESM2-0/ssp126/r1i1p1f1/tas/tas_day_MRI-ESM2-0_ssp126_r1i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242523662,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/MRI-ESM2-0/ssp126/r1i1p1f1/tas/tas_day_MRI-ESM2-0_ssp126_r1i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242516590,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/MRI-ESM2-0/ssp370/r1i1p1f1/tas/tas_day_MRI-ESM2-0_ssp370_r1i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242464661,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/MRI-ESM2-0/ssp370/r1i1p1f1/tas/tas_day_MRI-ESM2-0_ssp370_r1i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242648284,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/MRI-ESM2-0/ssp370/r1i1p1f1/tas/tas_day_MRI-ESM2-0_ssp370_r1i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 243171594,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/MRI-ESM2-0/ssp370/r1i1p1f1/tas/tas_day_MRI-ESM2-0_ssp370_r1i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242491165,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/MRI-ESM2-0/ssp370/r1i1p1f1/tas/tas_day_MRI-ESM2-0_ssp370_r1i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242479115,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  }
+ },
+ "NESM3": {
+  "ssp126": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/NESM3/ssp126/r1i1p1f1/tas/tas_day_NESM3_ssp126_r1i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242596629,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/NESM3/ssp126/r1i1p1f1/tas/tas_day_NESM3_ssp126_r1i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242519189,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/NESM3/ssp126/r1i1p1f1/tas/tas_day_NESM3_ssp126_r1i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 243291424,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/NESM3/ssp126/r1i1p1f1/tas/tas_day_NESM3_ssp126_r1i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242578510,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/NESM3/ssp126/r1i1p1f1/tas/tas_day_NESM3_ssp126_r1i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242616705,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": null,
+   "files": {},
+   "missing": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030
+   ]
+  }
+ },
+ "NorESM2-LM": {
+  "ssp126": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/NorESM2-LM/ssp126/r1i1p1f1/tas/tas_day_NorESM2-LM_ssp126_r1i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242169557,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/NorESM2-LM/ssp126/r1i1p1f1/tas/tas_day_NorESM2-LM_ssp126_r1i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242122948,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/NorESM2-LM/ssp126/r1i1p1f1/tas/tas_day_NorESM2-LM_ssp126_r1i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 242186288,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/NorESM2-LM/ssp126/r1i1p1f1/tas/tas_day_NorESM2-LM_ssp126_r1i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242139042,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/NorESM2-LM/ssp126/r1i1p1f1/tas/tas_day_NorESM2-LM_ssp126_r1i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242111125,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/NorESM2-LM/ssp370/r1i1p1f1/tas/tas_day_NorESM2-LM_ssp370_r1i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242165534,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/NorESM2-LM/ssp370/r1i1p1f1/tas/tas_day_NorESM2-LM_ssp370_r1i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242171121,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/NorESM2-LM/ssp370/r1i1p1f1/tas/tas_day_NorESM2-LM_ssp370_r1i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 242131496,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/NorESM2-LM/ssp370/r1i1p1f1/tas/tas_day_NorESM2-LM_ssp370_r1i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242109326,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/NorESM2-LM/ssp370/r1i1p1f1/tas/tas_day_NorESM2-LM_ssp370_r1i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242087839,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  }
+ },
+ "NorESM2-MM": {
+  "ssp126": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/NorESM2-MM/ssp126/r1i1p1f1/tas/tas_day_NorESM2-MM_ssp126_r1i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242518550,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/NorESM2-MM/ssp126/r1i1p1f1/tas/tas_day_NorESM2-MM_ssp126_r1i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242487328,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/NorESM2-MM/ssp126/r1i1p1f1/tas/tas_day_NorESM2-MM_ssp126_r1i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 242621034,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/NorESM2-MM/ssp126/r1i1p1f1/tas/tas_day_NorESM2-MM_ssp126_r1i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242532269,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/NorESM2-MM/ssp126/r1i1p1f1/tas/tas_day_NorESM2-MM_ssp126_r1i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242603278,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/NorESM2-MM/ssp370/r1i1p1f1/tas/tas_day_NorESM2-MM_ssp370_r1i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242577686,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/NorESM2-MM/ssp370/r1i1p1f1/tas/tas_day_NorESM2-MM_ssp370_r1i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242613577,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/NorESM2-MM/ssp370/r1i1p1f1/tas/tas_day_NorESM2-MM_ssp370_r1i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 242706889,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/NorESM2-MM/ssp370/r1i1p1f1/tas/tas_day_NorESM2-MM_ssp370_r1i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242518222,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/NorESM2-MM/ssp370/r1i1p1f1/tas/tas_day_NorESM2-MM_ssp370_r1i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242517682,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  }
+ },
+ "TaiESM1": {
+  "ssp126": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/TaiESM1/ssp126/r1i1p1f1/tas/tas_day_TaiESM1_ssp126_r1i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242769199,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/TaiESM1/ssp126/r1i1p1f1/tas/tas_day_TaiESM1_ssp126_r1i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 242911307,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/TaiESM1/ssp126/r1i1p1f1/tas/tas_day_TaiESM1_ssp126_r1i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 242747085,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/TaiESM1/ssp126/r1i1p1f1/tas/tas_day_TaiESM1_ssp126_r1i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242807664,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/TaiESM1/ssp126/r1i1p1f1/tas/tas_day_TaiESM1_ssp126_r1i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242873136,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": "r1i1p1f1",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/TaiESM1/ssp370/r1i1p1f1/tas/tas_day_TaiESM1_ssp370_r1i1p1f1_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 242851447,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/TaiESM1/ssp370/r1i1p1f1/tas/tas_day_TaiESM1_ssp370_r1i1p1f1_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 243013667,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/TaiESM1/ssp370/r1i1p1f1/tas/tas_day_TaiESM1_ssp370_r1i1p1f1_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 242996843,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/TaiESM1/ssp370/r1i1p1f1/tas/tas_day_TaiESM1_ssp370_r1i1p1f1_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 242958522,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/TaiESM1/ssp370/r1i1p1f1/tas/tas_day_TaiESM1_ssp370_r1i1p1f1_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 242977919,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  }
+ },
+ "UKESM1-0-LL": {
+  "ssp126": {
+   "variant": "r1i1p1f2",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/UKESM1-0-LL/ssp126/r1i1p1f2/tas/tas_day_UKESM1-0-LL_ssp126_r1i1p1f2_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 239150441,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/UKESM1-0-LL/ssp126/r1i1p1f2/tas/tas_day_UKESM1-0-LL_ssp126_r1i1p1f2_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 239267371,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/UKESM1-0-LL/ssp126/r1i1p1f2/tas/tas_day_UKESM1-0-LL_ssp126_r1i1p1f2_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 239215634,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/UKESM1-0-LL/ssp126/r1i1p1f2/tas/tas_day_UKESM1-0-LL_ssp126_r1i1p1f2_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 239119613,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/UKESM1-0-LL/ssp126/r1i1p1f2/tas/tas_day_UKESM1-0-LL_ssp126_r1i1p1f2_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 239195574,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  },
+  "ssp370": {
+   "variant": "r1i1p1f2",
+   "files": {
+    "2026": {
+     "key": "NEX-GDDP-CMIP6/UKESM1-0-LL/ssp370/r1i1p1f2/tas/tas_day_UKESM1-0-LL_ssp370_r1i1p1f2_gn_2026_v2.0.nc",
+     "version": "v2.0",
+     "size": 239175116,
+     "grid": "gn"
+    },
+    "2027": {
+     "key": "NEX-GDDP-CMIP6/UKESM1-0-LL/ssp370/r1i1p1f2/tas/tas_day_UKESM1-0-LL_ssp370_r1i1p1f2_gn_2027_v2.0.nc",
+     "version": "v2.0",
+     "size": 239216221,
+     "grid": "gn"
+    },
+    "2028": {
+     "key": "NEX-GDDP-CMIP6/UKESM1-0-LL/ssp370/r1i1p1f2/tas/tas_day_UKESM1-0-LL_ssp370_r1i1p1f2_gn_2028_v2.0.nc",
+     "version": "v2.0",
+     "size": 239184167,
+     "grid": "gn"
+    },
+    "2029": {
+     "key": "NEX-GDDP-CMIP6/UKESM1-0-LL/ssp370/r1i1p1f2/tas/tas_day_UKESM1-0-LL_ssp370_r1i1p1f2_gn_2029_v2.0.nc",
+     "version": "v2.0",
+     "size": 239210379,
+     "grid": "gn"
+    },
+    "2030": {
+     "key": "NEX-GDDP-CMIP6/UKESM1-0-LL/ssp370/r1i1p1f2/tas/tas_day_UKESM1-0-LL_ssp370_r1i1p1f2_gn_2030_v2.0.nc",
+     "version": "v2.0",
+     "size": 239053821,
+     "grid": "gn"
+    }
+   },
+   "missing": []
+  }
+ }
+}

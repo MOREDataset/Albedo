@@ -1,0 +1,61 @@
+region,season,crossing,years,median_doy,theil_sen_days_per_decade,ci95_low,ci95_high,kendall_tau,mann_kendall_p_classical,mk_variance_factor,mann_kendall_p,bh_fdr_q_timing,theil_sen_intercept_doy
+Arctic Tundra,albedo_season,onset,23,157,1.66667,-2.5,5,0.114625,0.457614,1,0.457614,0.988778,-178.5
+Arctic Tundra,albedo_season,end,23,263,-1.81818,-6,3.33333,-0.12253,0.426127,1,0.426127,0.988778,629.091
+Arctic Tundra,ndsi_season,onset,23,154,0,-4,4.73684,0.0158103,0.936665,1,0.936665,1,154
+Arctic Tundra,ndsi_season,end,15,255,1,-6.5,10,0.0952381,0.654854,1,0.654854,0.988778,54.6
+Arctic Tundra,t2m_season,onset,23,139,0,-4.54545,4,-0.00790514,0.978859,1,0.978859,1,139
+Arctic Tundra,t2m_season,end,23,264,0,-3.07692,2.5,-0.0711462,0.649425,1,0.649425,0.988778,264
+Bering Tundra,albedo_season,onset,23,151,0,-5,5,0,1,1,1,1,151
+Bering Tundra,albedo_season,end,23,282,0.588235,-5,7,0.0395257,0.81145,1,0.81145,1,163.529
+Bering Tundra,ndsi_season,onset,22,147,0,-4.44444,5,0,1,1,1,1,147
+Bering Tundra,ndsi_season,end,2,263,,,,,,,,,
+Bering Tundra,t2m_season,onset,23,128,0,-6.15385,8,0.00395257,1,1,1,1,128
+Bering Tundra,t2m_season,end,23,280,4.70588,-1.90476,11.1111,0.189723,0.212627,1,0.212627,0.857246,-668.471
+Bering Taiga,albedo_season,onset,23,135,1.66667,-4,8.33333,0.0988142,0.52531,1,0.52531,0.988778,-199.833
+Bering Taiga,albedo_season,end,23,294,-1.33333,-6.47059,5.55556,-0.0592885,0.710993,1,0.710993,0.988778,561.933
+Bering Taiga,ndsi_season,onset,21,137,0,-6,5.38462,-0.0047619,1,1,1,1,137
+Bering Taiga,ndsi_season,end,4,272,,,,,,,,,
+Bering Taiga,t2m_season,onset,23,113,-2.5,-8.88889,4,-0.110672,0.47399,1,0.47399,0.988778,616.25
+Bering Taiga,t2m_season,end,23,289,0,-6.42857,6,-0.00790514,0.978873,1,0.978873,1,289
+Intermontane Boreal,albedo_season,onset,23,129,3.52941,0,8.33333,0.280632,0.0634418,1,0.0634418,0.573654,-580.647
+Intermontane Boreal,albedo_season,end,22,286.5,0,-6.5,6.11111,-0.034632,0.842887,1,0.842887,1,286.5
+Intermontane Boreal,ndsi_season,onset,23,133,3.33333,-0.555556,7.85714,0.252964,0.0949416,1,0.0949416,0.573654,-537.333
+Intermontane Boreal,ndsi_season,end,6,266.5,,,,,,,,,
+Intermontane Boreal,t2m_season,onset,23,114,1.05263,-4,5,0.0513834,0.75057,1,0.75057,0.988778,-97.9474
+Intermontane Boreal,t2m_season,end,23,280,7.5,0,12.1053,0.328063,0.0295321,1,0.0295321,0.531578,-1233
+Alaska Range Transition,albedo_season,onset,23,148,2,-2.14286,8,0.158103,0.300805,1,0.300805,0.902414,-254.2
+Alaska Range Transition,albedo_season,end,23,284,1.17647,-6.66667,10,0.0474308,0.770982,1,0.770982,0.991262,46.7059
+Alaska Range Transition,ndsi_season,onset,23,158,3.33333,-3.15789,10,0.166008,0.277596,1,0.277596,0.902414,-514.667
+Alaska Range Transition,ndsi_season,end,23,259,-0.909091,-8.18182,5.55556,-0.0711462,0.652275,1,0.652275,0.988778,441.455
+Alaska Range Transition,t2m_season,onset,23,119,0.833333,-5.29412,6.66667,0.0671937,0.671385,1,0.671385,0.988778,-48.5
+Alaska Range Transition,t2m_season,end,23,276,6.15385,-1.11111,12.8571,0.249012,0.10098,1,0.10098,0.573654,-966.462
+Pacific Mountains Transition,albedo_season,onset,23,121,2,-4,8.75,0.102767,0.507949,1,0.507949,0.988778,-280.8
+Pacific Mountains Transition,albedo_season,end,22,299.5,-1.42857,-10,5,-0.0779221,0.630909,1,0.630909,0.988778,586.571
+Pacific Mountains Transition,ndsi_season,onset,23,127,4.28571,-0.833333,10,0.245059,0.106232,1,0.106232,0.573654,-734.429
+Pacific Mountains Transition,ndsi_season,end,8,269.5,,,,,,,,,
+Pacific Mountains Transition,t2m_season,onset,23,113,0,-4.28571,5,-0.0118577,0.957687,1,0.957687,1,113
+Pacific Mountains Transition,t2m_season,end,23,284,4.16667,-1.42857,10,0.237154,0.118194,1,0.118194,0.580224,-556.417
+Coast Mountains Transition,albedo_season,onset,23,172,-7.89474,-12.5,2,-0.249012,0.100821,1,0.100821,0.573654,1768.53
+Coast Mountains Transition,albedo_season,end,23,259,14.6154,3.88889,31.6667,0.395257,0.00886089,1,0.00886089,0.478488,-2685.38
+Coast Mountains Transition,ndsi_season,onset,15,208,8,-18.5714,31.1111,0.114286,0.585735,1,0.585735,0.988778,-1404
+Coast Mountains Transition,ndsi_season,end,15,211,8,-15,27.8571,0.142857,0.488422,1,0.488422,0.988778,-1400
+Coast Mountains Transition,t2m_season,onset,23,143,6.36364,0,11.5385,0.332016,0.027405,1,0.027405,0.531578,-1137
+Coast Mountains Transition,t2m_season,end,23,261,2.22222,0,5.71429,0.268775,0.0736233,1,0.0736233,0.573654,-186
+Coastal Rainforests,albedo_season,onset,23,193,-3.125,-14,9.28571,-0.0671937,0.672396,1,0.672396,0.988778,820.562
+Coastal Rainforests,albedo_season,end,23,282,-2.22222,-16.4706,8.88889,-0.0513834,0.750739,1,0.750739,0.988778,729.556
+Coastal Rainforests,ndsi_season,onset,6,234,,,,,,,,,
+Coastal Rainforests,ndsi_season,end,6,236,,,,,,,,,
+Coastal Rainforests,t2m_season,onset,23,117,-4,-10,2.14286,-0.205534,0.17684,1,0.17684,0.795779,923
+Coastal Rainforests,t2m_season,end,23,286,2.22222,-3.07692,7.69231,0.150198,0.326727,1,0.326727,0.928593,-161.111
+Aleutian Meadows,albedo_season,onset,23,149,-0.588235,-10,6.66667,-0.0158103,0.936783,1,0.936783,1,267.941
+Aleutian Meadows,albedo_season,end,23,298,1.57895,-3.33333,10,0.0909091,0.559572,1,0.559572,0.988778,-18.7368
+Aleutian Meadows,ndsi_season,onset,22,151.5,1.11111,-10,9.04762,0.034632,0.843218,1,0.843218,1,-72.2222
+Aleutian Meadows,ndsi_season,end,18,281.5,-2.30769,-11.4286,6.25,-0.111111,0.543327,1,0.543327,0.988778,747.077
+Aleutian Meadows,t2m_season,onset,23,111,-2,-10,5,-0.0632411,0.69141,1,0.69141,0.988778,512.4
+Aleutian Meadows,t2m_season,end,23,301,5.38462,-2.5,13.75,0.162055,0.289653,1,0.289653,0.902414,-782.308
+All Alaska,albedo_season,onset,23,151,0,-3.33333,4.16667,0.055336,0.729311,1,0.729311,0.988778,151
+All Alaska,albedo_season,end,23,277,1.05263,-4.44444,8,0.0711462,0.652351,1,0.652351,0.988778,65.4211
+All Alaska,ndsi_season,onset,23,147,2.35294,-1,5.38462,0.185771,0.222249,1,0.222249,0.857246,-326.176
+All Alaska,ndsi_season,end,20,272,1.54762,-5,6.66667,0.0631579,0.720612,1,0.720612,0.988778,-39.9226
+All Alaska,t2m_season,onset,23,124,3.125,-2.5,8.09524,0.173913,0.255273,1,0.255273,0.902414,-506.812
+All Alaska,t2m_season,end,23,274,6.5,0,11.6667,0.304348,0.0438863,1,0.0438863,0.573654,-1032.35

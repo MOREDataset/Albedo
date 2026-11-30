@@ -1,0 +1,34 @@
+season,covariate,unit,spearman_rho,chatterjee_xi,n
+MAM,NDSI,pixel-days,0.761988,0.449462,8083709
+MAM,NDVI,pixel-days,-0.298327,0.0623899,756081
+MAM,t2m,pixel-days,-0.62613,0.291368,15907257
+MAM,SWE,pixel-days,0.472427,0.269727,15301889
+MAM,snowfall,pixel-days,0.278895,0.0552832,15907257
+MAM,elevation,pixels (season mean Albedo),0.184691,0.0765577,9342
+MAM,slope,pixels (season mean Albedo),0.00483986,0.0336426,9342
+MAM,northness,pixels (season mean Albedo),-0.0626455,0.0715155,9342
+MAM,latitude,pixels (season mean Albedo),0.372991,0.278055,9342
+MAM,peak NDVI,pixels (season mean Albedo),-0.531293,0.178683,8333
+MAM,permafrost,pixels (season mean Albedo),0.418257,0.172958,8944
+JJA,NDSI,pixel-days,0.182985,0.0535602,7088025
+JJA,NDVI,pixel-days,-0.171764,0.0387089,3242581
+JJA,t2m,pixel-days,-0.275277,0.0572247,15671817
+JJA,SWE,pixel-days,0.118093,0.0148242,15189521
+JJA,snowfall,pixel-days,0.136471,0.0123711,15671817
+JJA,elevation,pixels (season mean Albedo),0.15638,0.0668456,9341
+JJA,slope,pixels (season mean Albedo),0.0996389,0.0336338,9341
+JJA,northness,pixels (season mean Albedo),-0.0526746,0.0395027,9341
+JJA,latitude,pixels (season mean Albedo),0.0533444,0.177723,9341
+JJA,peak NDVI,pixels (season mean Albedo),-0.306322,0.0768679,8333
+JJA,permafrost,pixels (season mean Albedo),0.100694,0.0903285,8942
+SON,NDSI,pixel-days,0.169423,0.103718,2396201
+SON,NDVI,pixel-days,-0.290217,0.066256,1365977
+SON,t2m,pixel-days,-0.546007,0.227971,9897702
+SON,SWE,pixel-days,0.557376,0.258191,9619624
+SON,snowfall,pixel-days,0.33779,0.0770592,9897702
+SON,elevation,pixels (season mean Albedo),0.351641,0.138984,9329
+SON,slope,pixels (season mean Albedo),0.0818056,0.0226115,9329
+SON,northness,pixels (season mean Albedo),-0.0646057,0.0463963,9329
+SON,latitude,pixels (season mean Albedo),0.27708,0.25085,9329
+SON,peak NDVI,pixels (season mean Albedo),-0.567273,0.193352,8333
+SON,permafrost,pixels (season mean Albedo),0.349976,0.139941,8938
