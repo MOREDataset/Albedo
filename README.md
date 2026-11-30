@@ -1,6 +1,6 @@
 # A Multi-Decadal Analysis of Albedo Trends & Future Perspectives in Alaska
 
-Code and result tables for a study of daily blue-sky shortwave albedo over Alaska on a 1-km grid, 2003-2025.
+Code and result tables for the study of daily blue-sky shortwave albedo over Alaska on a 1-km grid, 2003-2025.
 
 ## Research questions
 
