@@ -76,7 +76,8 @@ The notebook also exports MOD11A1 land surface temperature, which the analysis d
    It caches its results, and afterwards `E.figuresOnly = true` redraws the figures and tables in minutes.
    `E.figures` selects the figures drawn (`1:19` = all) and `E.nWorkers` the parallel workers (each needs about
    2-3 GB of memory). The CMIP6 tables of RQ3 are already in `EDA/cmip6/`; its README explains how to make them again.
-5. **Run `matlab/Paper_Figures.m`** for the study-area map. It writes to `paper/figures/`, so create that folder first.
+5. **Run `matlab/Paper_Figures.m`** for the study-area map. It draws the map on screen. To save it as PNG and PDF in
+   `paper/figures/`, create that folder and uncomment the two `exportgraphics` lines at the end of the script.
 
 Band dates are read from the GDAL band descriptions (`dYYYYMMDD`) that the Earth Engine exports write.
 
